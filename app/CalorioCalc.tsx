@@ -420,6 +420,11 @@ const LX = {
     vitoIdea: "🥕 Vito, une idée de repas ?",
     vitoMealPrompt: (kcal: string, p: string, g: string, l: string) => `Il me reste ${kcal} kcal aujourd'hui (dont environ ${p} g de protéines, ${g} g de glucides, ${l} g de lipides). Propose-moi 3 idées de repas simples et équilibrés qui rentrent dans ce budget.`,
     createFood: "Créer un aliment", createSub: "Ton propre aliment", myFoods: "Mes aliments",
+    myRecipes: "Mes recettes", rbNew: "Créer ma recette", rbNewSub: "Tes ingrédients, coupée en parts", rbTitle: "Ma recette",
+    rbName: "Nom de la recette", rbNamePh: "Ex. Cake aux pommes", rbParts: "Nombre de parts", rbPartsHint: "Ex. un cake coupé en 10 tranches : mets 10. Ensuite tu ajoutes « 1 part » en un tap.",
+    rbIngr: "Ingrédients", rbSearch: "Ajoute un ingrédient (farine, œufs, sucre…)", rbEmpty: "Ajoute tes ingrédients avec leurs quantités, comme dans ta recette.",
+    rbTotal: (k: string, g: string) => `Recette entière : ${k} kcal · ${g} g`, rbPerPart: (k: string, g: string) => `1 part : ${k} kcal (${g} g)`,
+    rbSaveAdd: "Enregistrer et ajouter 1 part", rbSave: "Enregistrer seulement", rbErr: "Donne un nom et ajoute au moins un ingrédient.", rbSaved: "Recette enregistrée ✓", rbPart: "1 part", rbEdit: "Modifier",
     recipes: "Recettes", recipesSub: "Plats prêts, en un tap", recPortionLbl: "/ portion",
     recCats: { tous: "Toutes", petitdej: "Petit-déj", healthy: "Healthy", plat: "Plats", sucre: "Sucré" } as Record<RecetteCat | "tous", string>,
     recIngr: (n: number) => `${n} ingrédient${n > 1 ? "s" : ""}`, recAdded: "Recette ajoutée ✓", waterGoalLbl: "Objectif",
@@ -508,6 +513,11 @@ const LX = {
     vitoIdea: "🥕 Vito, eine Idee?",
     vitoMealPrompt: (kcal: string, p: string, g: string, l: string) => `Mir bleiben heute ${kcal} kcal (davon etwa ${p} g Proteine, ${g} g Kohlenhydrate, ${l} g Fette). Schlag mir 3 einfache, ausgewogene Mahlzeiten vor, die in dieses Budget passen.`,
     createFood: "Lebensmittel erstellen", createSub: "Dein eigenes", myFoods: "Meine Lebensmittel",
+    myRecipes: "Meine Rezepte", rbNew: "Eigenes Rezept erstellen", rbNewSub: "Deine Zutaten, in Portionen geteilt", rbTitle: "Mein Rezept",
+    rbName: "Name des Rezepts", rbNamePh: "z. B. Apfelcake", rbParts: "Anzahl Portionen", rbPartsHint: "z. B. ein Cake in 10 Scheiben: gib 10 ein. Danach fügst du «1 Portion» mit einem Tipp hinzu.",
+    rbIngr: "Zutaten", rbSearch: "Zutat hinzufügen (Mehl, Eier, Zucker…)", rbEmpty: "Füge deine Zutaten mit den Mengen hinzu, wie im Rezept.",
+    rbTotal: (k: string, g: string) => `Ganzes Rezept: ${k} kcal · ${g} g`, rbPerPart: (k: string, g: string) => `1 Portion: ${k} kcal (${g} g)`,
+    rbSaveAdd: "Speichern und 1 Portion hinzufügen", rbSave: "Nur speichern", rbErr: "Gib einen Namen ein und füge mindestens eine Zutat hinzu.", rbSaved: "Rezept gespeichert ✓", rbPart: "1 Portion", rbEdit: "Bearbeiten",
     recipes: "Rezepte", recipesSub: "Fertige Gerichte, ein Tipp", recPortionLbl: "/ Portion",
     recCats: { tous: "Alle", petitdej: "Frühstück", healthy: "Healthy", plat: "Gerichte", sucre: "Süsses" } as Record<RecetteCat | "tous", string>,
     recIngr: (n: number) => `${n} Zutat${n > 1 ? "en" : ""}`, recAdded: "Rezept hinzugefügt ✓", waterGoalLbl: "Ziel",
@@ -596,6 +606,11 @@ const LX = {
     vitoIdea: "🥕 Vito, a meal idea?",
     vitoMealPrompt: (kcal: string, p: string, g: string, l: string) => `I have ${kcal} kcal left today (about ${p} g protein, ${g} g carbs, ${l} g fat). Suggest 3 simple, balanced meal ideas that fit this budget.`,
     createFood: "Create a food", createSub: "Your own food", myFoods: "My foods",
+    myRecipes: "My recipes", rbNew: "Create my recipe", rbNewSub: "Your ingredients, cut into servings", rbTitle: "My recipe",
+    rbName: "Recipe name", rbNamePh: "e.g. Apple cake", rbParts: "Number of servings", rbPartsHint: "e.g. a cake cut into 10 slices: enter 10. Then add “1 serving” in one tap.",
+    rbIngr: "Ingredients", rbSearch: "Add an ingredient (flour, eggs, sugar…)", rbEmpty: "Add your ingredients with their quantities, as in your recipe.",
+    rbTotal: (k: string, g: string) => `Whole recipe: ${k} kcal · ${g} g`, rbPerPart: (k: string, g: string) => `1 serving: ${k} kcal (${g} g)`,
+    rbSaveAdd: "Save and add 1 serving", rbSave: "Save only", rbErr: "Enter a name and add at least one ingredient.", rbSaved: "Recipe saved ✓", rbPart: "1 serving", rbEdit: "Edit",
     recipes: "Recipes", recipesSub: "Ready meals, one tap", recPortionLbl: "/ serving",
     recCats: { tous: "All", petitdej: "Breakfast", healthy: "Healthy", plat: "Mains", sucre: "Sweet" } as Record<RecetteCat | "tous", string>,
     recIngr: (n: number) => `${n} ingredient${n > 1 ? "s" : ""}`, recAdded: "Recipe added ✓", waterGoalLbl: "Goal",
@@ -710,7 +725,9 @@ const libMatch = (nom: string, words: string[]) => {
 };
 
 // Un aliment « à plat », quelle que soit sa source (base interne, Open Food Facts, photo).
-type Food = { id: string; nom: string; kcal: number; prot: number; gluc: number; lip: number; portion: number; emoji: string; brand?: string; code?: string };
+type Food = { id: string; nom: string; kcal: number; prot: number; gluc: number; lip: number; portion: number; emoji: string; brand?: string; code?: string; rec?: RecipeDef };
+// Recette perso : ingrédients (avec leurs quantités) et nombre de parts. Stockée comme aliment perso (synchronisé).
+type RecipeDef = { parts: number; items: { food: Food; grammes: number }[] };
 type Line = { key: string; food: Food; grammes: number; meal?: MealKey };
 type SavedMeal = { id: string; name: string; emoji: string; items: { food: Food; grammes: number }[] };
 const WATER_GOAL = 8; // verres de 250 ml ≈ 2 L
@@ -966,7 +983,15 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
   const [lines, setLines] = useState<Line[]>([]);
   const [recents, setRecents] = useState<Food[]>([]);
   const [addOpen, setAddOpen] = useState(false);
-  const [addMode, setAddMode] = useState<"menu" | "library" | "online" | "meals" | "create" | "recettes">("menu");
+  const [addMode, setAddMode] = useState<"menu" | "library" | "online" | "meals" | "create" | "recettes" | "builder">("menu");
+  const RB0 = { id: "", nom: "", emoji: "🍰", parts: "", items: [] as { key: string; food: Food; grammes: number }[] };
+  const [rb, setRb] = useState(RB0);
+  const [rbMsg, setRbMsg] = useState("");
+  // Changement d'écran dans la fenêtre d'ajout : on repart en haut.
+  useEffect(() => {
+    if (typeof document === "undefined") return;
+    document.querySelectorAll(".cl-chooser, .cl-chooser .cl-picker").forEach((el) => { (el as HTMLElement).scrollTop = 0; });
+  }, [addMode]);
   const [recCat, setRecCat] = useState<RecetteCat | "tous">("tous");
   const [addMeal, setAddMeal] = useState<MealKey | null>(null);
   const [pesees, setPesees] = useState<Pesee[]>([]);
@@ -2484,6 +2509,48 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
     setCfMsg(""); setAddOpen(false); setScanMissCode(null);
   };
   const deleteCustomFood = (id: string) => setCustomFoods((prev) => prev.filter((c) => c.id !== id));
+
+  // --- Mes recettes : ingrédients + nombre de parts → un aliment perso dont la portion = 1 part ---
+  const myRecipes = useMemo(() => customFoods.filter((c) => c.rec), [customFoods]);
+  const rbTotals = useMemo(() => {
+    let kcal = 0, prot = 0, gluc = 0, lip = 0, g = 0;
+    for (const it of rb.items) { const c = calcAliment(it.food, it.grammes); kcal += c.kcal; prot += c.prot; gluc += c.gluc; lip += c.lip; g += it.grammes; }
+    const parts = Math.max(1, Math.round(Number(rb.parts) || 1));
+    const partG = Math.max(1, Math.round(g / parts));
+    // Même calcul que l'ajout au journal (valeurs arrondies pour 100 g × poids d'une part).
+    const partKcal = g > 0 ? Math.round((Math.round((kcal * 100) / g) * partG) / 100) : 0;
+    return { kcal, prot, gluc, lip, g, parts, partKcal, partG };
+  }, [rb]);
+  const openBuilder = (f?: Food) => {
+    setRbMsg(""); setQ("");
+    if (f && f.rec) setRb({ id: f.id, nom: f.nom, emoji: f.emoji, parts: String(f.rec.parts), items: f.rec.items.map((it) => ({ key: newKey(), food: it.food, grammes: it.grammes })) });
+    else setRb(RB0);
+    setAddMode("builder");
+  };
+  const rbAddIngr = (food: Food) => {
+    haptic("tap");
+    // On garde l'ingrédient léger (sans recette imbriquée).
+    const lite: Food = { id: food.id, nom: food.nom, kcal: food.kcal, prot: food.prot, gluc: food.gluc, lip: food.lip, portion: food.portion, emoji: food.emoji, ...(food.brand ? { brand: food.brand } : {}) };
+    setRb((r) => ({ ...r, items: [...r.items, { key: newKey(), food: lite, grammes: food.portion || 100 }] }));
+    setQ("");
+  };
+  const rbSave = (andAdd: boolean) => {
+    const nom = rb.nom.trim();
+    const t = rbTotals;
+    if (!nom || !rb.items.length || t.g <= 0) { setRbMsg(x.rbErr); return; }
+    const k = 100 / t.g;
+    const food: Food = {
+      id: rb.id || `custom:${newKey()}`, nom: nom.slice(0, 60),
+      kcal: Math.round(t.kcal * k), prot: Math.round(t.prot * k * 10) / 10, gluc: Math.round(t.gluc * k * 10) / 10, lip: Math.round(t.lip * k * 10) / 10,
+      portion: t.partG, emoji: rb.emoji || "🍰",
+      rec: { parts: t.parts, items: rb.items.map(({ food: f, grammes }) => ({ food: f, grammes })) },
+    };
+    setCustomFoods((prev) => [food, ...prev.filter((c) => c.id !== food.id)].slice(0, 200));
+    if (andAdd) { addFood(food, addMeal ?? undefined); setAddOpen(false); }
+    else setAddMode("recettes");
+    setMealMsg(x.rbSaved); setTimeout(() => setMealMsg(""), 1800);
+    setRb(RB0); setRbMsg(""); setQ("");
+  };
   const customMatches = useMemo(() => {
     const words = libWords(q);
     return customFoods.filter((c) => !words.length || libMatch(c.nom, words));
@@ -2687,7 +2754,7 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
       else if (newTrophy) setNewTrophy("");
       else if (proOpen) setProOpen(false);
       else if (authOpen) setAuthOpen(false);
-      else if (addOpen) { if (addMode !== "menu") { setAddMode("menu"); setQ(""); } else setAddOpen(false); }
+      else if (addOpen) { if (addMode !== "menu") { setAddMode(addMode === "builder" ? "recettes" : "menu"); setQ(""); } else setAddOpen(false); }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -3634,8 +3701,8 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
         <div className="cl-scanoverlay" onClick={() => setAddOpen(false)}>
           <div className="cl-chooser" role="dialog" aria-modal="true" aria-label={t.addFood} onClick={(e) => e.stopPropagation()}>
             <div className="cl-chooser-h">
-              <b>{addMode === "menu" ? t.addFood : addMode === "library" ? `📚 ${t.mLib}` : addMode === "online" ? `🔍 ${t.mOnline}` : addMode === "meals" ? `⭐ ${x.myMeals}` : addMode === "recettes" ? `🍲 ${x.recipes}` : `➕ ${x.createFood}`}</b>
-              <button className="cl-chooser-x" aria-label={addMode === "menu" ? t.close : x.back} onClick={() => { if (addMode === "menu") setAddOpen(false); else { setAddMode("menu"); setQ(""); } }}>{addMode === "menu" ? "×" : "‹"}</button>
+              <b>{addMode === "menu" ? t.addFood : addMode === "library" ? `📚 ${t.mLib}` : addMode === "online" ? `🔍 ${t.mOnline}` : addMode === "meals" ? `⭐ ${x.myMeals}` : addMode === "recettes" ? `🍲 ${x.recipes}` : addMode === "builder" ? `🍰 ${x.rbTitle}` : `➕ ${x.createFood}`}</b>
+              <button className="cl-chooser-x" aria-label={addMode === "menu" ? t.close : x.back} onClick={() => { if (addMode === "menu") setAddOpen(false); else { setAddMode(addMode === "builder" ? "recettes" : "menu"); setQ(""); } }}>{addMode === "menu" ? "×" : "‹"}</button>
             </div>
 
             {addMode === "menu" && (
@@ -3713,6 +3780,29 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
 
             {addMode === "recettes" && (
               <div className="cl-picker">
+                <button className="cl-rbnew" onClick={() => openBuilder()}>
+                  <span className="cl-fem">➕</span>
+                  <span className="cl-f2n">{x.rbNew}<small>{x.rbNewSub}</small></span>
+                </button>
+                {myRecipes.length > 0 && (
+                  <>
+                    <div className="cl-secth">🍰 {x.myRecipes}</div>
+                    <div className="cl-foods">
+                      {myRecipes.map((f) => (
+                        <div key={f.id} className="cl-savedmeal">
+                          <button className="cl-savedmeal-add" onClick={() => { addFood(f, addMeal ?? undefined); setMealMsg(x.recAdded); setTimeout(() => setMealMsg(""), 1800); setAddOpen(false); }}>
+                            <span className="cl-fem">{f.emoji}</span>
+                            <span className="cl-f2n">{f.nom}<small> · {x.rbPart} = {f.portion} g</small></span>
+                            <span className="cl-f2k">{Math.round(calcAliment(f, f.portion).kcal)} kcal<small>/ {x.rbPart.replace(/^1\s*/, "")}</small></span>
+                          </button>
+                          <button className="cl-rbedit" onClick={() => openBuilder(f)} aria-label={x.rbEdit} title={x.rbEdit}>✎</button>
+                          <button className="cl-savedmeal-del" onClick={() => deleteCustomFood(f.id)} aria-label={x.del}>×</button>
+                        </div>
+                      ))}
+                    </div>
+                    <div className="cl-secth">🍲 {x.recipes}</div>
+                  </>
+                )}
                 <div className="cl-chips">
                   {(["tous", "petitdej", "healthy", "plat", "sucre"] as const).map((c) => (
                     <button key={c} className={recCat === c ? "on" : ""} onClick={() => setRecCat(c)}>{x.recCats[c]}</button>
@@ -3730,6 +3820,75 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
                     );
                   })}
                 </div>
+              </div>
+            )}
+
+            {addMode === "builder" && (
+              <div className="cl-picker cl-cform">
+                <label className="cl-cf-name"><span>{x.rbName}</span>
+                  <input value={rb.nom} onChange={(e) => setRb((r) => ({ ...r, nom: e.target.value }))} placeholder={x.rbNamePh} maxLength={60} />
+                </label>
+                <div className="cl-cf-emoji">
+                  <span>{x.cfEmoji}</span>
+                  <div className="cl-cf-emojis">
+                    {["🍰", "🧁", "🍪", "🥧", "🍞", "🥞", "🍲", "🍝", "🥗", "🍛", "🥘", "🍕", "🥣", "🍴"].map((e) => (
+                      <button key={e} type="button" className={rb.emoji === e ? "on" : ""} onClick={() => setRb((r) => ({ ...r, emoji: e }))}>{e}</button>
+                    ))}
+                  </div>
+                </div>
+                <label><span>{x.rbParts}</span>
+                  <input type="number" inputMode="numeric" min={1} max={100} value={rb.parts} placeholder="1" onChange={(e) => setRb((r) => ({ ...r, parts: e.target.value }))} />
+                </label>
+                <p className="cl-cf-hint" style={{ marginTop: -4, marginBottom: 12 }}>{x.rbPartsHint}</p>
+
+                <div className="cl-secth">🥄 {x.rbIngr}</div>
+                {rb.items.length === 0 ? (
+                  <p className="cl-histempty">{x.rbEmpty}</p>
+                ) : (
+                  <div className="cl-rbitems">
+                    {rb.items.map((it) => (
+                      <div key={it.key} className="cl-rbitem">
+                        <span className="cl-fem">{it.food.emoji}</span>
+                        <span className="cl-rbn">{it.food.nom}<small>{Math.round(calcAliment(it.food, it.grammes).kcal)} kcal</small></span>
+                        <input type="number" inputMode="numeric" min={0} aria-label={`${it.food.nom} (g)`} value={it.grammes || ""} onChange={(e) => { const g = Math.max(0, Number(e.target.value) || 0); setRb((r) => ({ ...r, items: r.items.map((i) => (i.key === it.key ? { ...i, grammes: g } : i)) })); }} />
+                        <span className="cl-rbg">g</span>
+                        <button className="cl-savedmeal-del" onClick={() => setRb((r) => ({ ...r, items: r.items.filter((i) => i.key !== it.key) }))} aria-label={x.del}>×</button>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                <input className="cl-search" style={{ marginTop: 10 }} aria-label={x.rbSearch} placeholder={x.rbSearch} value={q} onChange={(e) => setQ(e.target.value)} />
+                {q.trim().length >= 2 && (
+                  <div className="cl-foods cl-rbres">
+                    {customMatches.filter((f) => !f.rec || f.id !== rb.id).slice(0, 4).map((f) => (
+                      <button key={f.id} className="cl-food2" onClick={() => rbAddIngr(f)}>
+                        <span className="cl-fem">{f.emoji}</span><span className="cl-f2n">{f.nom}</span><span className="cl-f2k">{f.kcal} kcal<small>/100 g</small></span>
+                      </button>
+                    ))}
+                    {resultats.slice(0, 8).map((al) => (
+                      <button key={al.id} className="cl-food2" onClick={() => rbAddIngr(toFood(al, lang))}>
+                        <span className="cl-fem">{al.emoji}</span><span className="cl-f2n">{al.nom[lang]}</span><span className="cl-f2k">{al.kcal} kcal<small>/100 g</small></span>
+                      </button>
+                    ))}
+                    {offResults.slice(0, 8).map((f) => (
+                      <button key={f.id} className="cl-food2" onClick={() => rbAddIngr(f)}>
+                        <span className="cl-fem">{f.emoji}</span><span className="cl-f2n">{f.nom}{f.brand ? <small> · {f.brand}</small> : null}</span><span className="cl-f2k">{f.kcal} kcal<small>/100 g</small></span>
+                      </button>
+                    ))}
+                    {offLoading && <p className="cl-histempty">{t.offLoading}</p>}
+                  </div>
+                )}
+
+                {rb.items.length > 0 && (
+                  <div className="cl-rbsum">
+                    <div>{x.rbTotal(nf(lang).format(Math.round(rbTotals.kcal)), nf(lang).format(rbTotals.g))}</div>
+                    <b>{x.rbPerPart(nf(lang).format(rbTotals.partKcal), nf(lang).format(rbTotals.partG))}</b>
+                  </div>
+                )}
+                {rbMsg && <p className="cl-scanmsg" style={{ color: "var(--rose)" }}>{rbMsg}</p>}
+                <button className="cl-cf-save" onClick={() => rbSave(true)}>{x.rbSaveAdd}</button>
+                <button className="cl-rbsave2" onClick={() => rbSave(false)}>{x.rbSave}</button>
               </div>
             )}
 
@@ -4685,6 +4844,20 @@ a.cl-auth-g{text-decoration:none;justify-content:center}
 .cl-cf-grid label{margin-bottom:0}
 .cl-cf-hint{margin:12px 0 0;font-size:.78rem;line-height:1.5;color:var(--soft);font-weight:600}
 .cl-cf-save{width:100%;margin-top:12px;background:var(--btn);color:#fff;border:0;border-radius:14px;padding:14px;font-family:var(--disp);font-weight:600;font-size:1rem;cursor:pointer;box-shadow:0 12px 24px -10px rgba(22,163,74,.5)}
+/* mes recettes */
+.cl-rbnew{width:100%;display:flex;align-items:center;gap:10px;text-align:left;background:var(--greenbg);border:1.5px dashed var(--greenline);border-radius:14px;padding:12px 13px;cursor:pointer;margin-bottom:10px;color:var(--ink)}
+.cl-rbnew small{display:block;font-weight:600;color:var(--muted);font-size:.78rem}
+.cl-rbedit{flex:none;width:34px;height:34px;border:0;border-radius:10px;background:var(--card2);color:var(--ink);font-size:1rem;cursor:pointer;line-height:1}
+.cl-rbitems{display:flex;flex-direction:column;gap:7px}
+.cl-rbitem{display:flex;align-items:center;gap:8px;background:var(--card);border:1.5px solid var(--line);border-radius:13px;padding:7px 8px 7px 11px}
+.cl-rbn{flex:1;min-width:0;font-weight:700;font-size:.9rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cl-rbn small{display:block;font-weight:600;color:var(--soft);font-size:.74rem}
+.cl-cform .cl-rbitem input{width:74px;flex:none;padding:8px 9px;text-align:right}
+.cl-rbg{font-size:.8rem;font-weight:700;color:var(--muted)}
+.cl-rbres{margin-top:8px;max-height:260px;overflow-y:auto}
+.cl-rbsum{margin-top:14px;background:var(--greenbg);border:1.5px solid var(--greenline);border-radius:14px;padding:12px 14px;font-size:.86rem;color:var(--muted);font-weight:600;display:flex;flex-direction:column;gap:4px}
+.cl-rbsum b{font-family:var(--disp);font-size:1.08rem;color:var(--ink)}
+.cl-rbsave2{width:100%;margin-top:8px;background:none;border:1.5px solid var(--line);color:var(--ink);border-radius:14px;padding:12px;font-weight:700;font-size:.92rem;cursor:pointer}
 /* mini-stats (moyenne 7j + record) */
 .cl-statrow{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:14px;padding-top:15px;border-top:1px solid var(--line)}
 .cl-stile{text-align:center}

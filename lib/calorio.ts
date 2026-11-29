@@ -363,6 +363,15 @@ export const ALIMENTS: Aliment[] = [
   a("pesto", "Pesto", "Pesto", "Pesto", "snacks", 450, 5, 6, 45, 20, "🌿"),
   a("huile_olive", "Huile d'olive", "Olivenöl", "Olive oil", "snacks", 884, 0, 0, 100, 10, "🫒"),
   a("confiture", "Confiture", "Konfitüre", "Jam", "snacks", 250, 0.4, 60, 0.1, 20, "🍓"),
+  // Bases de pâtisserie (pour « Mes recettes ») : valeurs moyennes pour 100 g.
+  a("farine", "Farine blanche", "Weissmehl", "White flour", "feculents", 348, 10.5, 72, 1.2, 100, "🌾"),
+  a("farine_complete", "Farine complète", "Vollkornmehl", "Wholemeal flour", "feculents", 335, 12.5, 61, 2, 100, "🌾"),
+  a("maizena", "Maïzena (amidon de maïs)", "Maizena (Maisstärke)", "Cornflour (cornstarch)", "feculents", 350, 0.3, 86, 0.1, 15, "🌽"),
+  a("sucre", "Sucre", "Zucker", "Sugar", "snacks", 400, 0, 100, 0, 10, "🍬"),
+  a("sucre_glace", "Sucre glace", "Puderzucker", "Icing sugar", "snacks", 400, 0, 100, 0, 10, "🍬"),
+  a("cacao_poudre", "Cacao en poudre (non sucré)", "Kakaopulver (ungesüsst)", "Cocoa powder (unsweetened)", "snacks", 380, 21, 14, 22, 10, "🍫"),
+  a("levure_chimique", "Levure chimique", "Backpulver", "Baking powder", "snacks", 120, 0, 30, 0, 15, "🧁"),
+  a("huile_colza", "Huile de colza", "Rapsöl", "Rapeseed oil", "snacks", 884, 0, 0, 100, 10, "🫗"),
   a("sirop_erable", "Sirop d'érable", "Ahornsirup", "Maple syrup", "snacks", 260, 0, 67, 0.1, 20, "🍁"),
 
   // ── Plats & fast-food (suite) ──

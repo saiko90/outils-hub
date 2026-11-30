@@ -1,0 +1,380 @@
+{
+  "id": "raclette-tranches-par-personne",
+  "date": "2026-12-06",
+  "cat": "guides",
+  "emoji": "🧀",
+  "kcal": {
+    "value": "680–850",
+    "label": {
+      "fr": "kcal de fromage par personne",
+      "de": "kcal Käse pro Person"
+    }
+  },
+  "related": {
+    "aliments": [
+      "raclette",
+      "pomme_terre"
+    ],
+    "recettes": [
+      "raclette_valais"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Raclette Suisse : conseils pratiques (200 à 250 g de fromage par personne, conservation)",
+      "url": "https://www.raclette-suisse.ch/fileadmin/dateiablage/07_PDF/raclette_suisse_conseils_pratiques_fr.pdf"
+    },
+    {
+      "label": "Raclette Suisse : fiche produit (valeurs pour 100 g)",
+      "url": "https://www.raclette-suisse.ch/fileadmin/dateiablage/07_PDF/Produkteblatt_Raclette_Suisse_F.pdf"
+    },
+    {
+      "label": "Open Food Facts : Raclette suisse en tranches Coop (400 g = 10 tranches, 342 kcal pour 100 g)",
+      "url": "https://ch-fr.openfoodfacts.org/produit/5621536114761/raclette-suisse-coop"
+    },
+    {
+      "label": "Base d'aliments calorio : raclette, fromage (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/raclette-fromage"
+    },
+    {
+      "label": "Base d'aliments calorio : pomme de terre (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/pomme-de-terre"
+    }
+  ],
+  "fr": {
+    "slug": "raclette-combien-de-tranches-par-personne",
+    "title": "Raclette : combien de tranches par personne ?",
+    "cardTitle": "Raclette : combien de tranches par personne ?",
+    "description": "Compte 200 à 250 g de fromage par personne : 5 à 6 tranches de 40 g ou 8 à 10 de 25 g. Quantités pour 2 à 10 personnes et calories par tranche.",
+    "seoTitle": "Raclette : combien de tranches par personne ? (5 à 10)",
+    "intro": "Raclette Suisse conseille **200 à 250 g de fromage par personne** pour un repas. Ça fait **5 à 6 tranches** si elles pèsent 40 g (un paquet de 400 g en 10 tranches), ou **8 à 10 tranches** si elles pèsent 25 g. Côté calories, compte **680 à 850 kcal de fromage**, avant les pommes de terre.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Combien de tranches pour 200 à 250 g ?"
+      },
+      {
+        "type": "p",
+        "text": "Tout dépend de l'épaisseur. Pour connaître le poids de tes tranches, divise le poids du paquet par le nombre de tranches : la Raclette suisse en tranches de Coop, par exemple, compte **10 tranches pour 400 g, soit 40 g la tranche**."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Poids d'une tranche",
+          "Pour 200 g",
+          "Pour 250 g",
+          "Calories par tranche"
+        ],
+        "rows": [
+          [
+            "25 g (tranches fines)",
+            "8 tranches",
+            "10 tranches",
+            "85 kcal"
+          ],
+          [
+            "30 g",
+            "6 à 7 tranches",
+            "8 tranches",
+            "100 kcal"
+          ],
+          [
+            "40 g (paquet de 400 g en 10 tranches)",
+            "5 tranches",
+            "6 tranches",
+            "135 kcal"
+          ]
+        ],
+        "note": "Calculé avec environ 340 kcal pour 100 g de fromage à raclette suisse (Raclette Suisse, Coop : 342 kcal)."
+      },
+      {
+        "type": "h2",
+        "text": "Combien acheter selon le nombre d'invités"
+      },
+      {
+        "type": "p",
+        "text": "Raclette Suisse recommande de prévoir **autant de pommes de terre que de fromage**, cuites en robe des champs une trentaine de minutes pour qu'elles restent fermes."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Personnes",
+          "Fromage à raclette",
+          "Pommes de terre"
+        ],
+        "rows": [
+          [
+            "2",
+            "400 à 500 g",
+            "400 à 500 g"
+          ],
+          [
+            "4",
+            "800 g à 1 kg",
+            "800 g à 1 kg"
+          ],
+          [
+            "6",
+            "1,2 à 1,5 kg",
+            "1,2 à 1,5 kg"
+          ],
+          [
+            "8",
+            "1,6 à 2 kg",
+            "1,6 à 2 kg"
+          ],
+          [
+            "10",
+            "2 à 2,5 kg",
+            "2 à 2,5 kg"
+          ]
+        ],
+        "note": "Pour un repas principal. En entrée ou avec beaucoup d'accompagnements, vise plutôt le bas de la fourchette."
+      },
+      {
+        "type": "h2",
+        "text": "Combien de calories selon le nombre de tranches"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Nombre de tranches",
+          "Tranches de 25 g",
+          "Tranches de 40 g"
+        ],
+        "rows": [
+          [
+            "4 tranches",
+            "100 g · 340 kcal",
+            "160 g · 545 kcal"
+          ],
+          [
+            "5 tranches",
+            "125 g · 425 kcal",
+            "200 g · 680 kcal"
+          ],
+          [
+            "6 tranches",
+            "150 g · 510 kcal",
+            "240 g · 815 kcal"
+          ],
+          [
+            "8 tranches",
+            "200 g · 680 kcal",
+            "320 g · 1090 kcal"
+          ]
+        ],
+        "note": "Fromage seul. Ajoute environ 175 à 220 kcal pour 200 à 250 g de pommes de terre (87 kcal pour 100 g)."
+      },
+      {
+        "type": "p",
+        "text": "Pour le détail d'une soirée complète, avec la viande séchée, les cornichons et le Fendant, lis notre article [Combien de calories dans une soirée raclette ?](/mag/calories-soiree-raclette) (1100 à 1400 kcal par personne)."
+      },
+      {
+        "type": "h2",
+        "text": "Nos astuces pour une raclette bien dosée"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Compte les tranches, pas les poêlons** : un petit tas de tranches par personne au départ, et on en ressort d'autres si besoin.",
+          "**Commence par 4 tranches** et fais une pause : la faim arrive souvent un peu après le fromage.",
+          "**Les pommes de terre en libre-service** : elles calent bien pour peu de calories.",
+          "**Des légumes dans le poêlon** : champignons, poivrons ou tomates cerises ajoutent du volume pour quelques calories."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Il en reste ?",
+        "text": "Selon Raclette Suisse, le fromage entamé se garde **environ huit jours** emballé dans du film alimentaire, et **environ deux mois** sous vide. Parfait pour une croûte au fromage ou des [Älplermagronen](/mag/alplermagronen-calories-version-legere) la semaine suivante."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de tranches de raclette par personne ?",
+        "a": "Pour 200 à 250 g de fromage par personne, compte 5 à 6 tranches de 40 g, 6 à 8 tranches de 30 g, ou 8 à 10 tranches de 25 g."
+      },
+      {
+        "q": "Combien de fromage à raclette pour 4 personnes ?",
+        "a": "Prévois 800 g à 1 kg de fromage à raclette pour 4 personnes, et autant de pommes de terre, selon la recommandation de Raclette Suisse (200 à 250 g par personne)."
+      },
+      {
+        "q": "Combien de calories dans une tranche de raclette ?",
+        "a": "Avec environ 340 kcal pour 100 g, une tranche de 25 g apporte environ 85 kcal, une de 30 g environ 100 kcal et une de 40 g environ 135 kcal."
+      },
+      {
+        "q": "Comment noter ma raclette dans calorio ?",
+        "a": "Cherche « Raclette (fromage) » et entre le poids : nombre de tranches × poids d'une tranche (par exemple 5 × 40 g = 200 g). Ajoute ensuite « Pomme de terre » et ta boisson. La recette « Raclette valaisanne » s'ajoute aussi en un tap."
+      }
+    ],
+    "social": "Moi devant la raclette : « allez, juste 4 tranches » 🧀\nMoi à 22h : « bon, une dernière pour finir les patates » 😇\n\nRaclette Suisse conseille 200 à 250 g de fromage par personne : 5 à 6 tranches de 40 g, ou 8 à 10 tranches fines. Ça fait 680 à 850 kcal de fromage, avant les patates.\n\nEt chez toi, c'est combien de tranches ? Dis-le en commentaire 👇 Et tague la personne qui finit toujours le fromage des autres. Les quantités pour 2 à 10 personnes sont dans le Mag calorio, selon les conseils de @raclettesuisse : calorio.ch/mag\n\nRaclette: wie viele Scheiben pro Person? Alles im calorio Magazin.\n\n#calorio #raclette #raclettesuisse #valais #suisse #suisseromande #compteurdecalories"
+  },
+  "de": {
+    "slug": "raclette-wie-viele-scheiben-pro-person",
+    "title": "Raclette: Wie viele Scheiben pro Person?",
+    "cardTitle": "Raclette: Wie viele Scheiben pro Person?",
+    "description": "Rechne mit 200 bis 250 g Käse pro Person: 5 bis 6 Scheiben à 40 g oder 8 bis 10 à 25 g. Mengen für 2 bis 10 Personen und Kalorien pro Scheibe.",
+    "seoTitle": "Raclette: Wie viele Scheiben pro Person? (5 bis 10)",
+    "intro": "Raclette Suisse empfiehlt **200 bis 250 g Käse pro Person** als Hauptmahlzeit. Das sind **5 bis 6 Scheiben**, wenn sie 40 g wiegen (eine 400-g-Packung mit 10 Scheiben), oder **8 bis 10 Scheiben** à 25 g. Kalorien: **680 bis 850 kcal nur für den Käse**, ohne Gschwellti.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Wie viele Scheiben sind 200 bis 250 g?"
+      },
+      {
+        "type": "p",
+        "text": "Das hängt von der Dicke ab. Um das Gewicht deiner Scheiben zu kennen, teilst du das Packungsgewicht durch die Anzahl Scheiben: Der Raclette suisse in Scheiben von Coop zum Beispiel hat **10 Scheiben auf 400 g, also 40 g pro Scheibe**."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Gewicht einer Scheibe",
+          "Für 200 g",
+          "Für 250 g",
+          "Kalorien pro Scheibe"
+        ],
+        "rows": [
+          [
+            "25 g (dünne Scheiben)",
+            "8 Scheiben",
+            "10 Scheiben",
+            "85 kcal"
+          ],
+          [
+            "30 g",
+            "6 bis 7 Scheiben",
+            "8 Scheiben",
+            "100 kcal"
+          ],
+          [
+            "40 g (400-g-Packung mit 10 Scheiben)",
+            "5 Scheiben",
+            "6 Scheiben",
+            "135 kcal"
+          ]
+        ],
+        "note": "Berechnet mit rund 340 kcal pro 100 g Schweizer Raclettekäse (Raclette Suisse, Coop: 342 kcal)."
+      },
+      {
+        "type": "h2",
+        "text": "Wie viel einkaufen für wie viele Gäste"
+      },
+      {
+        "type": "p",
+        "text": "Raclette Suisse empfiehlt **gleich viel Kartoffeln wie Käse**, als Gschwellti rund 30 Minuten gekocht, damit sie fest bleiben."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Personen",
+          "Raclettekäse",
+          "Kartoffeln"
+        ],
+        "rows": [
+          [
+            "2",
+            "400 bis 500 g",
+            "400 bis 500 g"
+          ],
+          [
+            "4",
+            "800 g bis 1 kg",
+            "800 g bis 1 kg"
+          ],
+          [
+            "6",
+            "1,2 bis 1,5 kg",
+            "1,2 bis 1,5 kg"
+          ],
+          [
+            "8",
+            "1,6 bis 2 kg",
+            "1,6 bis 2 kg"
+          ],
+          [
+            "10",
+            "2 bis 2,5 kg",
+            "2 bis 2,5 kg"
+          ]
+        ],
+        "note": "Für eine Hauptmahlzeit. Als Vorspeise oder mit vielen Beilagen eher am unteren Rand planen."
+      },
+      {
+        "type": "h2",
+        "text": "Kalorien nach Anzahl Scheiben"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Anzahl Scheiben",
+          "Scheiben à 25 g",
+          "Scheiben à 40 g"
+        ],
+        "rows": [
+          [
+            "4 Scheiben",
+            "100 g · 340 kcal",
+            "160 g · 545 kcal"
+          ],
+          [
+            "5 Scheiben",
+            "125 g · 425 kcal",
+            "200 g · 680 kcal"
+          ],
+          [
+            "6 Scheiben",
+            "150 g · 510 kcal",
+            "240 g · 815 kcal"
+          ],
+          [
+            "8 Scheiben",
+            "200 g · 680 kcal",
+            "320 g · 1090 kcal"
+          ]
+        ],
+        "note": "Nur Käse. Für 200 bis 250 g Gschwellti kommen rund 175 bis 220 kcal dazu (87 kcal pro 100 g)."
+      },
+      {
+        "type": "p",
+        "text": "Den ganzen Abend mit Trockenfleisch, Essiggurken und Fendant findest du im Artikel [Wie viele Kalorien hat ein Raclette-Abend?](/de/magazin/kalorien-raclette-abend) (1100 bis 1400 kcal pro Person)."
+      },
+      {
+        "type": "h2",
+        "text": "Unsere Tipps für ein gut dosiertes Raclette"
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Scheiben zählen, nicht Pfännli**: Zu Beginn ein kleiner Stapel pro Person, bei Bedarf gibt es Nachschub.",
+          "**Mit 4 Scheiben anfangen** und kurz Pause machen: Das Sättigungsgefühl kommt oft erst etwas später.",
+          "**Gschwellti à discrétion**: Sie machen satt und haben wenig Kalorien.",
+          "**Gemüse ins Pfännli**: Champignons, Peperoni oder Cherrytomaten bringen Volumen für wenige Kalorien."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Käse übrig?",
+        "text": "Laut Raclette Suisse hält angeschnittener Käse **rund acht Tage** in Frischhaltefolie und **rund zwei Monate** vakuumiert. Ideal für eine Chässchnitte oder [Älplermagronen](/de/magazin/aelplermagronen-kalorien-leicht) in der Woche danach."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wie viele Raclettescheiben pro Person?",
+        "a": "Für 200 bis 250 g Käse pro Person rechnest du mit 5 bis 6 Scheiben à 40 g, 6 bis 8 Scheiben à 30 g oder 8 bis 10 Scheiben à 25 g."
+      },
+      {
+        "q": "Wie viel Raclettekäse für 4 Personen?",
+        "a": "Plane 800 g bis 1 kg Raclettekäse für 4 Personen und gleich viel Kartoffeln, nach der Empfehlung von Raclette Suisse (200 bis 250 g pro Person)."
+      },
+      {
+        "q": "Wie viele Kalorien hat eine Scheibe Raclettekäse?",
+        "a": "Bei rund 340 kcal pro 100 g hat eine Scheibe à 25 g etwa 85 kcal, à 30 g etwa 100 kcal und à 40 g etwa 135 kcal."
+      },
+      {
+        "q": "Wie erfasse ich mein Raclette in calorio?",
+        "a": "Suche nach «Raclettekäse» und gib das Gewicht ein: Anzahl Scheiben × Gewicht einer Scheibe (zum Beispiel 5 × 40 g = 200 g). Dann «Kartoffel» und dein Getränk hinzufügen. Das Rezept «Walliser Raclette» lässt sich auch mit einem Tipp hinzufügen."
+      }
+    ],
+    "social": "Ich vor dem Raclette: «nur 4 Scheiben» 🧀\nIch um 22 Uhr: «eine letzte noch, für die Gschwellti» 😇\n\nRaclette Suisse empfiehlt 200 bis 250 g Käse pro Person: 5 bis 6 Scheiben à 40 g oder 8 bis 10 dünne Scheiben. Das sind 680 bis 850 kcal nur für den Käse.\n\nMengen für 2 bis 10 Personen im calorio Magazin: calorio.ch/de/magazin\n\n#calorio #raclette #raclettesuisse #wallis #schweiz #kalorienzähler"
+  }
+}

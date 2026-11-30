@@ -1,0 +1,447 @@
+{
+  "id": "birchermuesli-proteine",
+  "date": "2026-12-02",
+  "cat": "sportif",
+  "emoji": "🥣",
+  "kcal": {
+    "value": "465",
+    "label": {
+      "fr": "kcal par bol",
+      "de": "kcal pro Schale"
+    }
+  },
+  "related": {
+    "aliments": [
+      "birchermuesli",
+      "flocons_avoine",
+      "fromage_blanc",
+      "pomme",
+      "noisettes",
+      "myrtilles",
+      "skyr"
+    ],
+    "recettes": [
+      "porridge_banane"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Base d'aliments calorio : Birchermüesli (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/birchermuesli"
+    },
+    {
+      "label": "Base d'aliments calorio : flocons d'avoine (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/flocons-d-avoine"
+    },
+    {
+      "label": "Base d'aliments calorio : fromage blanc maigre / séré maigre (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/fromage-blanc-maigre"
+    },
+    {
+      "label": "Base d'aliments calorio : lait demi-écrémé (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/lait-1-2-ecreme"
+    },
+    {
+      "label": "Base d'aliments calorio : pomme (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/pomme"
+    },
+    {
+      "label": "Base d'aliments calorio : noisettes (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/noisettes"
+    },
+    {
+      "label": "Base d'aliments calorio : myrtilles (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/myrtilles"
+    },
+    {
+      "label": "Base d'aliments calorio : skyr (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/skyr"
+    },
+    {
+      "label": "Base d'aliments calorio : banane (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/banane"
+    },
+    {
+      "label": "Base d'aliments calorio : whey en poudre (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/whey-poudre"
+    },
+    {
+      "label": "International Society of Sports Nutrition : position sur les protéines et l'exercice (Jäger et al., 2017)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153"
+    }
+  ],
+  "fr": {
+    "slug": "birchermuesli-proteine-calories",
+    "title": "Birchermüesli protéiné : 29 g de protéines au petit-déjeuner",
+    "cardTitle": "Birchermüesli protéiné : 29 g de protéines",
+    "description": "Un bol de Birchermüesli classique apporte 280 kcal et 8 g de protéines. Avec du séré maigre, tu montes à 29 g pour 465 kcal. Recette et variantes.",
+    "seoTitle": "Birchermüesli calories : 280 kcal, version protéinée 29 g",
+    "intro": "Un bol de Birchermüesli classique (200 g) apporte **environ 280 kcal et 8 g de protéines**. En remplaçant le yaourt par du séré maigre, ton bol monte à **29 g de protéines pour environ 465 kcal** : un vrai petit-déjeuner de sportif, prêt la veille.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Le Birchermüesli classique : bon, mais léger en protéines"
+      },
+      {
+        "type": "p",
+        "text": "Le Birchermüesli, imaginé vers 1900 par le médecin zurichois Maximilian Bircher-Benner, mélange flocons d'avoine, pomme râpée et produit laitier. Selon les recettes, on y met du yaourt, de la crème ou du lait condensé. En moyenne, il compte **140 kcal et 4 g de protéines pour 100 g**."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Portion",
+          "Calories",
+          "Protéines"
+        ],
+        "rows": [
+          [
+            "Petit bol (200 g)",
+            "280 kcal",
+            "8 g"
+          ],
+          [
+            "Grand bol (250 g)",
+            "350 kcal",
+            "10 g"
+          ]
+        ],
+        "note": "Valeurs moyennes d'un Birchermüesli préparé (base d'aliments calorio)."
+      },
+      {
+        "type": "p",
+        "text": "C'est un bon petit-déjeuner, mais avec 8 à 10 g de protéines, il reste loin des **20 à 40 g par repas** que l'International Society of Sports Nutrition cite comme repère pour les personnes qui s'entraînent."
+      },
+      {
+        "type": "h2",
+        "text": "La recette du Birchermüesli protéiné (1 portion)"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ingrédient",
+          "Quantité",
+          "Calories",
+          "Protéines"
+        ],
+        "rows": [
+          [
+            "Flocons d'avoine",
+            "40 g",
+            "149 kcal",
+            "5 g"
+          ],
+          [
+            "Séré maigre (Magerquark)",
+            "150 g",
+            "100 kcal",
+            "18 g"
+          ],
+          [
+            "Lait demi-écrémé",
+            "1 dl",
+            "47 kcal",
+            "3,5 g"
+          ],
+          [
+            "Pomme râpée",
+            "1 pièce (150 g)",
+            "78 kcal",
+            "0,5 g"
+          ],
+          [
+            "Noisettes hachées",
+            "10 g",
+            "63 kcal",
+            "1,5 g"
+          ],
+          [
+            "Myrtilles (surgelées en hiver)",
+            "50 g",
+            "28 kcal",
+            "0,5 g"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 465 kcal",
+            "29 g"
+          ]
+        ],
+        "note": "Environ 64 g de glucides et 11 g de lipides par bol."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Le soir, mélange les flocons d'avoine avec le lait et le séré maigre.",
+          "Râpe la pomme avec la peau, ajoute quelques gouttes de jus de citron pour qu'elle ne brunisse pas, et mélange.",
+          "Couvre et laisse au frigo pendant la nuit : les flocons gonflent et deviennent crémeux.",
+          "Le matin, ajoute les myrtilles et les noisettes hachées. Si c'est trop épais, détends avec un peu de lait."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Pourquoi le séré maigre ?",
+        "text": "Le séré maigre apporte **12 g de protéines pour 100 g** et presque pas de matières grasses. Il donne au Bircher la même texture crémeuse que la crème, avec beaucoup plus de protéines. Tu le trouves en pot de 250 ou 500 g chez Migros et Coop."
+      },
+      {
+        "type": "h2",
+        "text": "Cinq façons de l'adapter"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Version",
+          "Calories",
+          "Protéines"
+        ],
+        "rows": [
+          [
+            "Classique (bol de 200 g)",
+            "280 kcal",
+            "8 g"
+          ],
+          [
+            "Protéinée (recette ci-dessus)",
+            "465 kcal",
+            "29 g"
+          ],
+          [
+            "Avec 150 g de skyr au lieu du séré",
+            "460 kcal",
+            "27 g"
+          ],
+          [
+            "Protéinée + 20 g de whey",
+            "540 kcal",
+            "45 g"
+          ],
+          [
+            "Prise de muscle : 60 g d'avoine, 200 g de séré, 15 g de noisettes, + 1 banane",
+            "695 kcal",
+            "39 g"
+          ]
+        ],
+        "note": "Les totaux sont calculés avec les valeurs pour 100 g de la base d'aliments calorio."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Pour un jour d'entraînement** : la version prise de muscle tient bien jusqu'à midi, surtout avant une sortie à ski ou une séance le matin.",
+          "**Pour plus de douceur** : une cuillère à café de miel (10 g) ajoute environ 30 kcal ; une pomme bien mûre suffit souvent.",
+          "**Pour varier** : poire, mandarine, framboises surgelées ou un peu de cannelle en décembre.",
+          "**Pour la semaine** : prépare deux ou trois bocaux d'un coup, ils se gardent bien au frigo jusqu'au lendemain soir."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**D'autres repas riches en protéines :** les [Gschwellti au séré aux herbes](/mag/gschwellti-sere-proteines-calories) (45 g de protéines) et le [chili con carne](/mag/chili-con-carne-calories-proteines) (52 g)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de calories dans un Birchermüesli ?",
+        "a": "Un Birchermüesli préparé compte en moyenne 140 kcal pour 100 g : environ 280 kcal pour un bol de 200 g et 350 kcal pour 250 g. La version protéinée de cet article apporte environ 465 kcal."
+      },
+      {
+        "q": "Le Birchermüesli est-il riche en protéines ?",
+        "a": "Pas vraiment dans sa version classique : environ 8 g par bol de 200 g. Avec 150 g de séré maigre, tu passes à environ 29 g de protéines par bol."
+      },
+      {
+        "q": "Peut-on préparer le Birchermüesli la veille ?",
+        "a": "Oui, c'est même conseillé : une nuit au frigo rend les flocons crémeux. Ajoute les fruits fragiles et les noisettes le matin pour qu'ils restent croquants."
+      },
+      {
+        "q": "Comment noter un Birchermüesli dans calorio ?",
+        "a": "Pour un Bircher acheté ou classique, cherche « Birchermüesli » et indique le poids de ton bol. Pour la version protéinée, ajoute « Flocons d'avoine » (40 g), « Fromage blanc maigre » (150 g, c'est le séré maigre), « Lait 1/2 écrémé » (100 g), « Pomme », « Noisettes » et « Myrtilles ». calorio additionne aussi tes protéines du jour."
+      }
+    ],
+    "social": "Moi le soir : « demain je me lève tôt pour un vrai petit-déj ». Moi le matin : 5 minutes de retard et un café 🥣😴\n\nBonne nouvelle : le Birchermüesli se prépare la veille. Avec du séré maigre, ton bol passe de 8 g à 29 g de protéines, pour environ 465 kcal.\n\nTeam pomme râpée ou team myrtilles ? Dis-le-nous en commentaire 👇 La recette et cinq variantes (skyr, whey, prise de muscle…) sont dans le Mag calorio : calorio.ch/mag\n\nProtein-Birchermüesli: 29 g Eiweiss zum Zmorge. Rezept im calorio Magazin.\n\n#calorio #birchermuesli #proteines #petitdejeuner #sport #mealprep #suisseromande #compteurdecalories"
+  },
+  "de": {
+    "slug": "protein-birchermuesli-kalorien",
+    "title": "Protein-Birchermüesli: 29 g Eiweiss zum Zmorge",
+    "cardTitle": "Protein-Birchermüesli: 29 g Eiweiss",
+    "description": "Ein klassisches Birchermüesli hat 280 kcal und 8 g Eiweiss pro Schale. Mit Magerquark kommst du auf 29 g bei 465 kcal. Rezept und Varianten.",
+    "seoTitle": "Birchermüesli Kalorien: 280 kcal, mit Quark 29 g Protein",
+    "intro": "Eine Schale klassisches Birchermüesli (200 g) liefert **rund 280 kcal und 8 g Eiweiss**. Ersetzt du das Joghurt durch Magerquark, kommt deine Schale auf **29 g Eiweiss bei rund 465 kcal**: ein richtiges Sportler-Zmorge, am Vorabend vorbereitet.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Das klassische Birchermüesli: fein, aber wenig Eiweiss"
+      },
+      {
+        "type": "p",
+        "text": "Das Birchermüesli, um 1900 vom Zürcher Arzt Maximilian Bircher-Benner erfunden, besteht aus Haferflocken, geriebenem Apfel und einem Milchprodukt. Je nach Rezept kommen Joghurt, Rahm oder Kondensmilch dazu. Im Schnitt hat es **140 kcal und 4 g Eiweiss pro 100 g**."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Portion",
+          "Kalorien",
+          "Eiweiss"
+        ],
+        "rows": [
+          [
+            "Kleine Schale (200 g)",
+            "280 kcal",
+            "8 g"
+          ],
+          [
+            "Grosse Schale (250 g)",
+            "350 kcal",
+            "10 g"
+          ]
+        ],
+        "note": "Durchschnittswerte für ein zubereitetes Birchermüesli (calorio Lebensmitteldatenbank)."
+      },
+      {
+        "type": "p",
+        "text": "Ein gutes Zmorge, aber mit 8 bis 10 g Eiweiss weit weg von den **20 bis 40 g pro Mahlzeit**, die die International Society of Sports Nutrition als Richtwert für Trainierende nennt."
+      },
+      {
+        "type": "h2",
+        "text": "Das Rezept für das Protein-Birchermüesli (1 Portion)"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Zutat",
+          "Menge",
+          "Kalorien",
+          "Eiweiss"
+        ],
+        "rows": [
+          [
+            "Haferflocken",
+            "40 g",
+            "149 kcal",
+            "5 g"
+          ],
+          [
+            "Magerquark",
+            "150 g",
+            "100 kcal",
+            "18 g"
+          ],
+          [
+            "Milch teilentrahmt",
+            "1 dl",
+            "47 kcal",
+            "3,5 g"
+          ],
+          [
+            "Geriebener Apfel",
+            "1 Stück (150 g)",
+            "78 kcal",
+            "0,5 g"
+          ],
+          [
+            "Gehackte Haselnüsse",
+            "10 g",
+            "63 kcal",
+            "1,5 g"
+          ],
+          [
+            "Heidelbeeren (im Winter tiefgekühlt)",
+            "50 g",
+            "28 kcal",
+            "0,5 g"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 465 kcal",
+            "29 g"
+          ]
+        ],
+        "note": "Rund 64 g Kohlenhydrate und 11 g Fett pro Schale."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Am Abend die Haferflocken mit der Milch und dem Magerquark mischen.",
+          "Den Apfel mit Schale reiben, ein paar Tropfen Zitronensaft dazugeben, damit er nicht braun wird, und untermischen.",
+          "Zugedeckt über Nacht in den Kühlschrank stellen: Die Flocken quellen auf und werden cremig.",
+          "Am Morgen Heidelbeeren und gehackte Haselnüsse darüber geben. Ist es zu dick, mit etwas Milch verdünnen."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Warum Magerquark?",
+        "text": "Magerquark liefert **12 g Eiweiss pro 100 g** und fast kein Fett. Er macht das Birchermüesli so cremig wie Rahm, mit viel mehr Eiweiss. Du findest ihn im 250- oder 500-g-Becher bei Migros und Coop."
+      },
+      {
+        "type": "h2",
+        "text": "Fünf Varianten"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Variante",
+          "Kalorien",
+          "Eiweiss"
+        ],
+        "rows": [
+          [
+            "Klassisch (Schale à 200 g)",
+            "280 kcal",
+            "8 g"
+          ],
+          [
+            "Protein (Rezept oben)",
+            "465 kcal",
+            "29 g"
+          ],
+          [
+            "Mit 150 g Skyr statt Quark",
+            "460 kcal",
+            "27 g"
+          ],
+          [
+            "Protein + 20 g Whey",
+            "540 kcal",
+            "45 g"
+          ],
+          [
+            "Muskelaufbau: 60 g Haferflocken, 200 g Quark, 15 g Haselnüsse, + 1 Banane",
+            "695 kcal",
+            "39 g"
+          ]
+        ],
+        "note": "Berechnet mit den Werten pro 100 g aus der calorio Lebensmitteldatenbank."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Für Trainingstage**: Die Muskelaufbau-Variante hält gut bis zum Zmittag, vor allem vor einem Skitag oder einem Training am Morgen.",
+          "**Für mehr Süsse**: Ein Kaffeelöffel Honig (10 g) bringt rund 30 kcal; ein reifer Apfel reicht oft schon.",
+          "**Zur Abwechslung**: Birne, Mandarine, tiefgekühlte Himbeeren oder im Dezember etwas Zimt.",
+          "**Für die Woche**: Bereite zwei, drei Gläser auf einmal vor, sie halten im Kühlschrank gut bis am nächsten Abend."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "**Weitere eiweissreiche Mahlzeiten:** [Gschwellti mit Kräuterquark](/de/magazin/gschwellti-kraeuterquark-protein-kalorien) (45 g Eiweiss) und [Chili con Carne](/de/magazin/chili-con-carne-kalorien-protein) (52 g)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wie viele Kalorien hat ein Birchermüesli?",
+        "a": "Ein zubereitetes Birchermüesli hat im Schnitt 140 kcal pro 100 g: rund 280 kcal für eine Schale à 200 g und 350 kcal für 250 g. Die Protein-Variante aus diesem Artikel liefert rund 465 kcal."
+      },
+      {
+        "q": "Ist Birchermüesli eiweissreich?",
+        "a": "In der klassischen Version nicht wirklich: rund 8 g pro Schale à 200 g. Mit 150 g Magerquark kommst du auf rund 29 g Eiweiss pro Schale."
+      },
+      {
+        "q": "Kann man Birchermüesli am Vorabend zubereiten?",
+        "a": "Ja, das ist sogar ideal: Eine Nacht im Kühlschrank macht die Flocken cremig. Empfindliche Früchte und Nüsse erst am Morgen dazugeben, damit sie knackig bleiben."
+      },
+      {
+        "q": "Wie erfasse ich ein Birchermüesli in calorio?",
+        "a": "Für ein gekauftes oder klassisches Birchermüesli suchst du nach «Birchermüesli» und gibst das Gewicht deiner Schale ein. Für die Protein-Variante fügst du «Haferflocken» (40 g), «Magerquark» (150 g), «Milch teilentrahmt» (100 g), «Apfel», «Haselnüsse» und «Heidelbeeren» hinzu. calorio zählt auch dein Eiweiss des Tages zusammen."
+      }
+    ],
+    "social": "Ich am Abend: «Morgen stehe ich früh auf für ein richtiges Zmorge.» Ich am Morgen: 5 Minuten zu spät und ein Kafi 🥣😴\n\nGute Nachricht: Das Birchermüesli machst du am Vorabend. Mit Magerquark steigt deine Schale von 8 g auf 29 g Eiweiss, bei rund 465 kcal.\n\nRezept und fünf Varianten (Skyr, Whey, Muskelaufbau…) im calorio Magazin: calorio.ch/de/magazin\n\n#calorio #birchermuesli #protein #zmorge #sport #mealprep #schweiz #kalorienzähler"
+  }
+}

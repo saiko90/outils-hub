@@ -105,7 +105,7 @@ const L = {
     addFood: "Ajouter un aliment", mLib: "Bibliothèque", mLibSub: "Aliments courants, par catégorie", mOnline: "Recherche en ligne", mOnlineSub: "Migros, Coop, marques…", mScan: "Code-barres", mScanSub: "Scanne le produit", mPhoto: "Photo de l'assiette", mPhotoSub: "L'IA estime les calories", rechercheLib: "Filtrer la bibliothèque…", onlineHint: "Tape le nom d'un produit ou d'une marque pour chercher dans la base mondiale.",
     scanUnsupported: "Le scan n'est pas supporté par ce navigateur — utilise la recherche.",
     scanDenied: "Accès caméra refusé.", scanPhotoBtn: "📸 Photographier le code-barres", scanReading: "Lecture du code-barres…", scanUnreadable: "Code-barres illisible sur la photo. Réessaie de plus près, bien éclairé et à plat.", scanSearching: "Recherche du produit…", scanNotFound: "Produit introuvable dans la base.", scanAddManual: "Ajouter ce produit en 10 s",
-    scanTitle: "Vise le code-barres", scanClose: "Fermer",
+    scanTitle: "Vise le code-barres", scanClose: "Fermer", scanHelp: "Ça ne lit pas ? Approche-toi doucement, bien éclairé, code bien droit. Ou :", scanType: "⌨️ Taper le code", scanTypePh: "Les chiffres sous le code-barres", scanGo: "Chercher", scanPhotoShort: "📸 Photo du code",
     photoTitle: "Vito a repéré ces aliments", photoAddAll: "Tout ajouter", photoAnalyzing: "Vito analyse ta photo…",
     photoNone: "Je n'ai pas reconnu d'aliment sur la photo. Réessaie avec une photo plus nette.",
     photoErr: "Souci d'analyse. Réessaie.", notReadyShort: "Analyse pas encore activée.",
@@ -201,7 +201,7 @@ const L = {
     addFood: "Lebensmittel hinzufügen", mLib: "Bibliothek", mLibSub: "Häufige Lebensmittel, nach Kategorie", mOnline: "Online-Suche", mOnlineSub: "Migros, Coop, Marken…", mScan: "Barcode", mScanSub: "Produkt scannen", mPhoto: "Foto vom Teller", mPhotoSub: "KI schätzt die Kalorien", rechercheLib: "Bibliothek filtern…", onlineHint: "Gib einen Produkt- oder Markennamen ein, um in der weltweiten Datenbank zu suchen.",
     scanUnsupported: "Scan wird von diesem Browser nicht unterstützt — nutze die Suche.",
     scanDenied: "Kamerazugriff verweigert.", scanPhotoBtn: "📸 Strichcode fotografieren", scanReading: "Strichcode wird gelesen…", scanUnreadable: "Strichcode auf dem Foto nicht lesbar. Versuch es näher, gut beleuchtet und gerade.", scanSearching: "Produkt wird gesucht…", scanNotFound: "Produkt nicht in der Datenbank gefunden.", scanAddManual: "Produkt in 10 Sek. hinzufügen",
-    scanTitle: "Barcode anvisieren", scanClose: "Schliessen",
+    scanTitle: "Barcode anvisieren", scanClose: "Schliessen", scanHelp: "Klappt nicht? Langsam näher, gut beleuchtet, Code gerade halten. Oder:", scanType: "⌨️ Code eintippen", scanTypePh: "Die Ziffern unter dem Barcode", scanGo: "Suchen", scanPhotoShort: "📸 Foto vom Code",
     photoTitle: "Vito hat diese Lebensmittel erkannt", photoAddAll: "Alle hinzufügen", photoAnalyzing: "Vito analysiert dein Foto…",
     photoNone: "Kein Lebensmittel erkannt. Versuch ein schärferes Foto.",
     photoErr: "Analyse-Problem. Nochmal versuchen.", notReadyShort: "Analyse noch nicht aktiviert.",
@@ -296,7 +296,7 @@ const L = {
     addFood: "Add a food", mLib: "Library", mLibSub: "Common foods, by category", mOnline: "Online search", mOnlineSub: "Migros, Coop, brands…", mScan: "Barcode", mScanSub: "Scan the product", mPhoto: "Photo of your plate", mPhotoSub: "AI estimates the calories", rechercheLib: "Filter the library…", onlineHint: "Type a product or brand name to search the global database.",
     scanUnsupported: "Scanning isn't supported by this browser — use search.",
     scanDenied: "Camera access denied.", scanPhotoBtn: "📸 Take a photo of the barcode", scanReading: "Reading the barcode…", scanUnreadable: "Couldn't read the barcode in the photo. Try closer, well lit and straight on.", scanSearching: "Looking up product…", scanNotFound: "Product not found in the database.", scanAddManual: "Add this product in 10s",
-    scanTitle: "Aim at the barcode", scanClose: "Close",
+    scanTitle: "Aim at the barcode", scanClose: "Close", scanHelp: "Not reading? Move closer slowly, good light, code straight. Or:", scanType: "⌨️ Type the code", scanTypePh: "The digits under the barcode", scanGo: "Search", scanPhotoShort: "📸 Photo of the code",
     photoTitle: "Vito spotted these foods", photoAddAll: "Add all", photoAnalyzing: "Vito is analysing your photo…",
     photoNone: "I didn't recognise any food. Try a sharper photo.",
     photoErr: "Analysis issue. Try again.", notReadyShort: "Analysis not activated yet.",
@@ -1047,6 +1047,14 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
   const [offLoading, setOffLoading] = useState(false);
   // scan code-barres
   const [scanning, setScanning] = useState(false);
+  const [scanHelp, setScanHelp] = useState(false); // aide après quelques secondes sans lecture
+  const [scanTyping, setScanTyping] = useState(false);
+  const [scanCode, setScanCode] = useState("");
+  useEffect(() => {
+    if (!scanning) { setScanHelp(false); setScanTyping(false); setScanCode(""); return; }
+    const id = setTimeout(() => setScanHelp(true), 5000);
+    return () => clearTimeout(id);
+  }, [scanning]);
   const [scanMsg, setScanMsg] = useState("");
   const videoRef = useRef<HTMLVideoElement>(null);
   const scanStop = useRef<(() => void) | null>(null);
@@ -2775,6 +2783,17 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
     }
     if (lastFocusRef.current) { try { lastFocusRef.current.focus(); } catch { /* ignore */ } lastFocusRef.current = null; }
   }, [anyDialog]);
+  // Caméra arrière en haute définition (les codes-barres fins deviennent lisibles) + mise au point continue si possible.
+  const SCAN_VIDEO: MediaTrackConstraints = { facingMode: "environment", width: { ideal: 1920 }, height: { ideal: 1080 } };
+  const tuneTrack = (stream: MediaStream) => {
+    const tk = stream.getVideoTracks()[0];
+    try { tk?.applyConstraints({ advanced: [{ focusMode: "continuous" } as MediaTrackConstraintSet] }).catch(() => {}); } catch { /* ignore */ }
+  };
+  const submitScanCode = () => {
+    const c = scanCode.replace(/\D/g, "");
+    if (c.length < 8) return;
+    stopScan(); lookupBarcode(c);
+  };
   const startScan = async () => {
     setScanMsg("");
     setScanning(true);
@@ -2785,7 +2804,8 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
     try {
       if (BD) {
         // Chemin natif rapide (Chrome / Android)
-        const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" } });
+        const stream = await navigator.mediaDevices.getUserMedia({ video: SCAN_VIDEO });
+        tuneTrack(stream);
         video.srcObject = stream;
         await video.play().catch(() => {});
         const detector = new BD({ formats: ["ean_13", "ean_8", "upc_a", "upc_e", "code_128"] });
@@ -2808,10 +2828,15 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
         requestAnimationFrame(tick);
       } else {
         // Secours toutes plateformes (Safari iOS/macOS…) via ZXing, chargé à la demande
-        const { BrowserMultiFormatReader } = await import("@zxing/browser");
-        const reader = new BrowserMultiFormatReader();
+        // Formats limités aux codes produits + « essayer plus fort » : bien plus fiable sur iPhone.
+        const [{ BrowserMultiFormatReader }, { DecodeHintType, BarcodeFormat }] = await Promise.all([import("@zxing/browser"), import("@zxing/library")]);
+        const hints = new Map<unknown, unknown>([
+          [DecodeHintType.POSSIBLE_FORMATS, [BarcodeFormat.EAN_13, BarcodeFormat.EAN_8, BarcodeFormat.UPC_A, BarcodeFormat.UPC_E, BarcodeFormat.CODE_128]],
+          [DecodeHintType.TRY_HARDER, true],
+        ]);
+        const reader = new BrowserMultiFormatReader(hints as never, { delayBetweenScanAttempts: 80 });
         const controls = await reader.decodeFromConstraints(
-          { video: { facingMode: "environment" } },
+          { video: SCAN_VIDEO },
           video,
           (result, _err, ctrls) => {
             if (result) {
@@ -2822,6 +2847,7 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
           }
         );
         scanStop.current = () => controls.stop();
+        if (video.srcObject instanceof MediaStream) tuneTrack(video.srcObject);
       }
     } catch { setScanMsg(t.scanDenied); setScanning(false); }
   };
@@ -4001,9 +4027,27 @@ export default function CalorioCalc({ lang: propLang }: { lang: Lang }) {
       {scanning && (
         <div className="cl-scanoverlay">
           <div className="cl-scanbox" role="dialog" aria-modal="true" aria-label={t.scanTitle}>
-            <video ref={videoRef} className="cl-scanvid" playsInline muted />
-            <div className="cl-scanframe" aria-hidden />
+            <div className="cl-scanview">
+              <video ref={videoRef} className="cl-scanvid" playsInline muted />
+              <div className="cl-scanframe" aria-hidden />
+            </div>
             <div className="cl-scanttl">{t.scanTitle}</div>
+            {(scanHelp || scanTyping) && (
+              <div className="cl-scanhelp">
+                {!scanTyping && <p>{t.scanHelp}</p>}
+                {scanTyping ? (
+                  <form className="cl-scantype" onSubmit={(e) => { e.preventDefault(); submitScanCode(); }}>
+                    <input autoFocus inputMode="numeric" pattern="[0-9 ]*" maxLength={20} aria-label={t.scanTypePh} placeholder={t.scanTypePh} value={scanCode} onChange={(e) => setScanCode(e.target.value)} />
+                    <button type="submit" disabled={scanCode.replace(/\D/g, "").length < 8}>{t.scanGo}</button>
+                  </form>
+                ) : (
+                  <div className="cl-scanalt">
+                    <button onClick={() => setScanTyping(true)}>{t.scanType}</button>
+                    <button onClick={() => { stopScan(); barcodeFileRef.current?.click(); }}>{t.scanPhotoShort}</button>
+                  </div>
+                )}
+              </div>
+            )}
             <button className="cl-scanclose" onClick={stopScan}>{t.scanClose}</button>
           </div>
         </div>
@@ -4666,8 +4710,14 @@ a.cl-login-inst{display:inline-flex;align-items:center;justify-content:center;te
 .cl-ob-later{text-align:center;font-size:.76rem;color:var(--soft);margin:11px 0 2px}
 .cl-scanbox{position:relative;width:min(92vw,420px);display:flex;flex-direction:column;align-items:center;gap:14px}
 .cl-scanvid{width:100%;border-radius:18px;background:#000;aspect-ratio:4/3;object-fit:cover}
-.cl-scanframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-60%);width:70%;height:120px;border:3px solid #34d17f;border-radius:14px;box-shadow:0 0 0 999px rgba(0,0,0,.25)}
+.cl-scanview{position:relative;width:100%;border-radius:18px;overflow:hidden}
+.cl-scanframe{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:70%;height:120px;border:3px solid #34d17f;border-radius:14px;box-shadow:0 0 0 999px rgba(0,0,0,.25)}
 .cl-scanttl{color:#fff;font-weight:700}
+.cl-scanhelp{width:100%;background:rgba(0,0,0,.55);border-radius:16px;padding:12px;color:#fff;font-size:.86rem;font-weight:700;text-align:center;display:flex;flex-direction:column;gap:10px}
+.cl-scanhelp p{margin:0;line-height:1.4}
+.cl-scanalt{display:flex;gap:8px}.cl-scanalt button{flex:1;background:#fff;color:#111;border:0;border-radius:11px;padding:11px 8px;font-weight:800;cursor:pointer}
+.cl-scantype{display:flex;gap:8px}.cl-scantype input{flex:1;min-width:0;border:0;border-radius:11px;padding:11px 12px;font-size:1rem;font-weight:700;letter-spacing:.04em}
+.cl-scantype button{background:#16a34a;color:#fff;border:0;border-radius:11px;padding:11px 14px;font-weight:800;cursor:pointer}.cl-scantype button:disabled{opacity:.5}
 .cl-scanclose{background:var(--card);color:#111;border:0;border-radius:11px;padding:12px 22px;font-weight:800;cursor:pointer}
 .cl-chooser{width:min(94vw,460px);max-height:86vh;overflow:auto;background:var(--card);border-radius:26px;padding:22px;box-shadow:0 30px 70px -20px rgba(14,40,24,.5)}
 .cl-chooser-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}

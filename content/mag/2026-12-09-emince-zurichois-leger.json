@@ -1,0 +1,490 @@
+{
+  "id": "emince-zurichois-leger",
+  "date": "2026-12-09",
+  "cat": "leger",
+  "emoji": "🍄",
+  "kcal": {
+    "value": "440",
+    "label": {
+      "fr": "kcal par assiette",
+      "de": "kcal pro Teller"
+    }
+  },
+  "related": {
+    "aliments": [
+      "geschnetzeltes",
+      "poulet",
+      "champignons",
+      "riz",
+      "rosti",
+      "spaetzli"
+    ],
+    "recettes": [
+      "poulet_riz_brocoli"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Base d'aliments calorio : émincé zurichois (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/emince-zurichois"
+    },
+    {
+      "label": "Base d'aliments calorio : rösti (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/rosti"
+    },
+    {
+      "label": "Open Food Facts : Poulet Brust Optigal, Migros (107 kcal pour 100 g, cru)",
+      "url": "https://world.openfoodfacts.org/product/2137738009703"
+    },
+    {
+      "label": "Open Food Facts : demi-crème 25 % Coop Qualité&Prix (249 kcal pour 100 g)",
+      "url": "https://world.openfoodfacts.org/product/7627534345655/demi-creme-coop-qualite-prix"
+    },
+    {
+      "label": "Fooby (Coop) : recette classique de l'émincé à la zurichoise",
+      "url": "https://fooby.ch/en/recipes/amp.id-9137.html"
+    },
+    {
+      "label": "Base d'aliments calorio : champignons (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/champignons"
+    },
+    {
+      "label": "Base d'aliments calorio : oignon (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/oignon"
+    },
+    {
+      "label": "Base d'aliments calorio : huile de colza (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/huile-de-colza"
+    },
+    {
+      "label": "Base d'aliments calorio : vin blanc (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/vin-blanc"
+    },
+    {
+      "label": "Base d'aliments calorio : lait demi-écrémé (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/lait-1-2-ecreme"
+    },
+    {
+      "label": "Base d'aliments calorio : Maïzena (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/maizena-amidon-de-mais"
+    },
+    {
+      "label": "Base d'aliments calorio : riz cuit (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/riz-cuit"
+    },
+    {
+      "label": "Base d'aliments calorio : pomme de terre (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/pomme-de-terre"
+    },
+    {
+      "label": "Base d'aliments calorio : spätzli (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/spatzli"
+    }
+  ],
+  "fr": {
+    "slug": "emince-zurichois-leger-calories",
+    "title": "Émincé zurichois léger : la recette à 440 kcal avec le riz",
+    "cardTitle": "Émincé zurichois léger : 440 kcal",
+    "description": "Un émincé zurichois classique avec rösti, c'est environ 700 kcal. Notre version au poulet et à la demi-crème tient dans 440 kcal avec le riz.",
+    "seoTitle": "Émincé zurichois léger : recette à 440 kcal",
+    "seoDescription": "Émincé zurichois léger au poulet et à la demi-crème : environ 440 kcal avec le riz et 40 g de protéines, contre 700 kcal pour le classique avec rösti.",
+    "intro": "Un émincé zurichois classique avec ses rösti apporte **environ 700 kcal**. Avec du blanc de poulet, beaucoup de champignons et un peu de demi-crème, l'assiette descend à **environ 440 kcal avec le riz**, pour près de 40 g de protéines.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Le classique : environ 700 kcal"
+      },
+      {
+        "type": "p",
+        "text": "La base calorio compte **150 kcal pour 100 g** d'émincé zurichois (veau, champignons, sauce à la crème) et 164 kcal pour 100 g de rösti. Une assiette de restaurant ressemble souvent à ceci :"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Élément",
+          "Quantité",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Émincé zurichois à la crème",
+            "250 g",
+            "375 kcal"
+          ],
+          [
+            "Rösti",
+            "200 g",
+            "328 kcal"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 700 kcal"
+          ]
+        ],
+        "note": "La sauce à la crème entière (35 % de matière grasse) et le beurre des rösti font l'essentiel de la différence avec la version légère."
+      },
+      {
+        "type": "h2",
+        "text": "La version légère pour 1 personne"
+      },
+      {
+        "type": "p",
+        "text": "On garde tout ce qui fait le goût, les champignons, l'oignon, le vin blanc et une sauce crémeuse, mais on remplace le veau par du blanc de poulet suisse (par exemple Optigal à la Migros) et la crème entière par un peu de **demi-crème** (par exemple Coop Qualité&Prix, 25 %) allongée de lait. Poids crus :"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Ingrédient",
+          "Quantité",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Blanc de poulet, cru, en lamelles",
+            "120 g",
+            "128 kcal"
+          ],
+          [
+            "Huile de colza",
+            "4 g (1 c. à café)",
+            "35 kcal"
+          ],
+          [
+            "Champignons de Paris",
+            "150 g",
+            "33 kcal"
+          ],
+          [
+            "Oignon",
+            "40 g",
+            "16 kcal"
+          ],
+          [
+            "Vin blanc",
+            "0,2 dl",
+            "16 kcal"
+          ],
+          [
+            "Demi-crème 25 %",
+            "25 g (2 c. à soupe)",
+            "62 kcal"
+          ],
+          [
+            "Lait demi-écrémé",
+            "0,6 dl",
+            "28 kcal"
+          ],
+          [
+            "Maïzena",
+            "4 g",
+            "14 kcal"
+          ],
+          [
+            "Riz cuit",
+            "80 g",
+            "104 kcal"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 440 kcal"
+          ]
+        ],
+        "note": "Sans le riz, l'émincé seul compte environ 335 kcal. Le persil, le sel, le poivre et un peu de bouillon ne changent presque rien."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Fais dorer le poulet dans l'huile à feu vif, 2 à 3 minutes, puis réserve-le.",
+          "Dans la même poêle, fais revenir l'oignon et les champignons jusqu'à ce que leur eau s'évapore.",
+          "Déglace au vin blanc, ajoute le lait mélangé à la Maïzena et laisse épaissir 1 à 2 minutes.",
+          "Remets le poulet, ajoute la demi-crème hors du feu, sale, poivre et parsème de persil."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Riz, rösti ou spätzli ?"
+      },
+      {
+        "type": "p",
+        "text": "L'accompagnement change beaucoup le total. Avec l'émincé léger (environ 335 kcal), compte :"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Accompagnement",
+          "Quantité",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Riz cuit",
+            "80 g",
+            "104 kcal"
+          ],
+          [
+            "Riz cuit, grosse portion",
+            "150 g",
+            "195 kcal"
+          ],
+          [
+            "Pommes de terre vapeur",
+            "200 g",
+            "174 kcal"
+          ],
+          [
+            "Spätzli",
+            "150 g",
+            "258 kcal"
+          ],
+          [
+            "Rösti",
+            "200 g",
+            "328 kcal"
+          ]
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Beaucoup de champignons** : 150 g ne coûtent que 33 kcal et donnent du volume et du goût.",
+          "**La demi-crème à la fin, hors du feu** : elle reste onctueuse et il en faut moins.",
+          "**Une salade verte avant** : elle remplit l'assiette pour quelques calories.",
+          "**Tu préfères le veau ?** Choisis une escalope de veau et garde la sauce allégée ; il suffit de noter la viande à la place du poulet dans calorio."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Le bon réflexe",
+        "text": "Le vrai émincé zurichois avec rösti reste un plat de fête à savourer au restaurant. La version maison, elle, peut revenir chaque semaine : elle cale bien grâce aux protéines et se prépare en 20 minutes."
+      },
+      {
+        "type": "p",
+        "text": "**D'autres classiques en version légère :** les [rösti au four](/mag/rosti-au-four-leger-calories) et les [Älplermagronen légers](/mag/alplermagronen-calories-version-legere)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de calories dans un émincé zurichois avec rösti ?",
+        "a": "Environ 700 kcal pour 250 g d'émincé à la crème et 200 g de rösti, selon les valeurs de la base calorio."
+      },
+      {
+        "q": "Comment alléger un émincé zurichois ?",
+        "a": "Remplace le veau par du blanc de poulet, la crème entière par un peu de demi-crème allongée de lait, mets beaucoup de champignons et sers avec du riz plutôt que des rösti. L'assiette passe d'environ 700 à 440 kcal."
+      },
+      {
+        "q": "Combien de protéines dans la version légère ?",
+        "a": "Environ 40 g par assiette, dont 30 g viennent des 120 g de blanc de poulet."
+      },
+      {
+        "q": "Comment noter un émincé zurichois dans calorio ?",
+        "a": "Pour le plat classique, cherche « émincé zurichois » dans calorio et ajuste la portion. Pour la version légère, ajoute les ingrédients un par un (poulet, champignons, riz cuit, lait demi-écrémé) et compte environ 60 kcal pour les 2 cuillères à soupe de demi-crème. Attention, le « blanc de poulet » de calorio correspond au poulet cuit : pèse-le après cuisson."
+      }
+    ],
+    "social": "Moi : « ce soir, on mange léger ». Aussi moi : « un petit émincé zurichois à la crème ? » 🍄😇\n\nBonne nouvelle : la version maison au poulet et à la demi-crème tient dans 440 kcal avec le riz, pour environ 40 g de protéines. Le classique avec rösti, c'est plutôt 700 kcal.\n\nTeam rösti ou team riz ? Dis-le en commentaire 👇 La recette en 4 étapes est dans le Mag calorio : calorio.ch/mag\n\nZürcher Geschnetzeltes leicht: 440 kcal mit Reis. Rezept im calorio Magazin.\n\n#calorio #eminceazurichoise #geschnetzeltes #recettelegere #proteines #suisseromande #compteurdecalories"
+  },
+  "de": {
+    "slug": "zuercher-geschnetzeltes-leicht-kalorien",
+    "title": "Zürcher Geschnetzeltes leicht: Rezept mit 440 kcal inklusive Reis",
+    "cardTitle": "Geschnetzeltes leicht: 440 kcal",
+    "description": "Klassisches Zürcher Geschnetzeltes mit Rösti hat rund 700 kcal. Unsere Variante mit Poulet und Halbrahm kommt mit Reis auf 440 kcal.",
+    "seoTitle": "Zürcher Geschnetzeltes leicht: Rezept mit 440 kcal",
+    "seoDescription": "Zürcher Geschnetzeltes leicht mit Poulet und Halbrahm: rund 440 kcal mit Reis und 40 g Eiweiss, statt 700 kcal für den Klassiker mit Rösti. Mit Rezept.",
+    "intro": "Ein klassisches Zürcher Geschnetzeltes mit Rösti liefert **rund 700 kcal**. Mit Pouletbrust, vielen Champignons und etwas Halbrahm sinkt der Teller auf **rund 440 kcal mit Reis**, bei fast 40 g Eiweiss.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Der Klassiker: rund 700 kcal"
+      },
+      {
+        "type": "p",
+        "text": "Die calorio Datenbank rechnet mit **150 kcal pro 100 g** Zürcher Geschnetzeltes (Kalb, Champignons, Rahmsauce) und 164 kcal pro 100 g Rösti. Ein Teller im Restaurant sieht oft so aus:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Zutat",
+          "Menge",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Zürcher Geschnetzeltes mit Rahmsauce",
+            "250 g",
+            "375 kcal"
+          ],
+          [
+            "Rösti",
+            "200 g",
+            "328 kcal"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 700 kcal"
+          ]
+        ],
+        "note": "Die Sauce mit Vollrahm (35 % Fett) und die Butter in der Rösti machen den grössten Unterschied zur leichten Variante."
+      },
+      {
+        "type": "h2",
+        "text": "Die leichte Variante für 1 Person"
+      },
+      {
+        "type": "p",
+        "text": "Alles, was den Geschmack ausmacht, bleibt: Champignons, Zwiebel, Weisswein und eine sämige Sauce. Statt Kalb gibt es Schweizer Pouletbrust (zum Beispiel Optigal von der Migros), statt Vollrahm etwas **Halbrahm** (zum Beispiel Coop Qualité&Prix, 25 %), verlängert mit Milch. Rohgewichte:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Zutat",
+          "Menge",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Pouletbrust, roh, geschnetzelt",
+            "120 g",
+            "128 kcal"
+          ],
+          [
+            "Rapsöl",
+            "4 g (1 TL)",
+            "35 kcal"
+          ],
+          [
+            "Champignons",
+            "150 g",
+            "33 kcal"
+          ],
+          [
+            "Zwiebel",
+            "40 g",
+            "16 kcal"
+          ],
+          [
+            "Weisswein",
+            "0,2 dl",
+            "16 kcal"
+          ],
+          [
+            "Halbrahm 25 %",
+            "25 g (2 EL)",
+            "62 kcal"
+          ],
+          [
+            "Milch teilentrahmt",
+            "0,6 dl",
+            "28 kcal"
+          ],
+          [
+            "Maizena",
+            "4 g",
+            "14 kcal"
+          ],
+          [
+            "Reis, gekocht",
+            "80 g",
+            "104 kcal"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 440 kcal"
+          ]
+        ],
+        "note": "Ohne Reis hat das Geschnetzelte allein rund 335 kcal. Peterli, Salz, Pfeffer und etwas Bouillon fallen kaum ins Gewicht."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Poulet im Öl bei starker Hitze 2 bis 3 Minuten anbraten und beiseitestellen.",
+          "In derselben Pfanne Zwiebel und Champignons dünsten, bis ihr Wasser verdampft ist.",
+          "Mit Weisswein ablöschen, die mit Maizena verrührte Milch dazugeben und 1 bis 2 Minuten eindicken lassen.",
+          "Poulet zurück in die Pfanne geben, Halbrahm neben dem Herd unterrühren, würzen und mit Peterli bestreuen."
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Reis, Rösti oder Spätzli?"
+      },
+      {
+        "type": "p",
+        "text": "Die Beilage verändert das Total stark. Zum leichten Geschnetzelten (rund 335 kcal) kommen:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Beilage",
+          "Menge",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Reis, gekocht",
+            "80 g",
+            "104 kcal"
+          ],
+          [
+            "Reis, grosse Portion",
+            "150 g",
+            "195 kcal"
+          ],
+          [
+            "Salzkartoffeln",
+            "200 g",
+            "174 kcal"
+          ],
+          [
+            "Spätzli",
+            "150 g",
+            "258 kcal"
+          ],
+          [
+            "Rösti",
+            "200 g",
+            "328 kcal"
+          ]
+        ]
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Viele Champignons**: 150 g kosten nur 33 kcal und bringen Volumen und Geschmack.",
+          "**Halbrahm am Schluss, neben dem Herd**: Die Sauce bleibt cremig und du brauchst weniger.",
+          "**Ein grüner Salat vorneweg**: Er füllt den Teller für wenige Kalorien.",
+          "**Lieber Kalb?** Nimm ein Kalbsschnitzel und behalte die leichte Sauce; erfasse in calorio einfach das Fleisch statt Poulet."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Der richtige Reflex",
+        "text": "Das echte Zürcher Geschnetzeltes mit Rösti bleibt ein Festessen, das man im Restaurant geniesst. Die Variante für zu Hause darf jede Woche auf den Tisch: Sie macht dank Eiweiss lange satt und ist in 20 Minuten fertig."
+      },
+      {
+        "type": "p",
+        "text": "**Weitere Klassiker in leicht:** die [Ofen-Rösti](/de/magazin/ofen-roesti-leicht-kalorien) und die [leichten Älplermagronen](/de/magazin/aelplermagronen-kalorien-leicht)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wie viele Kalorien hat Zürcher Geschnetzeltes mit Rösti?",
+        "a": "Rund 700 kcal für 250 g Geschnetzeltes mit Rahmsauce und 200 g Rösti, gemäss den Werten der calorio Datenbank."
+      },
+      {
+        "q": "Wie mache ich Zürcher Geschnetzeltes leichter?",
+        "a": "Ersetze Kalb durch Pouletbrust und Vollrahm durch wenig Halbrahm mit Milch, nimm viele Champignons und serviere Reis statt Rösti. So sinkt der Teller von rund 700 auf 440 kcal."
+      },
+      {
+        "q": "Wie viel Eiweiss hat die leichte Variante?",
+        "a": "Rund 40 g pro Teller, davon 30 g aus den 120 g Pouletbrust."
+      },
+      {
+        "q": "Wie erfasse ich Zürcher Geschnetzeltes in calorio?",
+        "a": "Für den Klassiker suchst du in calorio nach «Zürcher Geschnetzeltes» und passt die Portion an. Für die leichte Variante erfasst du die Zutaten einzeln (Poulet, Champignons, gekochter Reis, Milch) und rechnest für die 2 EL Halbrahm rund 60 kcal dazu. Achtung: «Pouletbrust» in calorio entspricht gegartem Poulet, also nach dem Kochen wägen."
+      }
+    ],
+    "social": "Ich: «Heute Abend essen wir leicht.» Auch ich: «Ein kleines Zürcher Geschnetzeltes mit Rahm?» 🍄😇\n\nGute Nachricht: Die Variante mit Poulet und Halbrahm hat mit Reis rund 440 kcal und etwa 40 g Eiweiss. Der Klassiker mit Rösti liegt eher bei 700 kcal.\n\nRezept in 4 Schritten im calorio Magazin: calorio.ch/de/magazin\n\n#calorio #geschnetzeltes #zuerigeschnetzeltes #leichtkochen #protein #schweiz #kalorienzähler"
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "id": "laeckerli-bale",
+  "date": "2026-12-13",
+  "cat": "classiques",
+  "emoji": "🍪",
+  "kcal": {
+    "value": "32",
+    "label": {
+      "fr": "kcal par Läckerli",
+      "de": "kcal pro Läckerli"
+    }
+  },
+  "related": {
+    "aliments": [
+      "laeckerli",
+      "mailaenderli",
+      "zimtsterne",
+      "mandarine",
+      "the"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Läckerli Huus : Basler Läckerli Original, sachet snack de 33 g (4 Läckerli, 388 kcal pour 100 g)",
+      "url": "https://www.laeckerli-huus.ch/en/BaslerLackerliOriginalSnack20x33g/artdet/1174"
+    },
+    {
+      "label": "Läckerli Huus : Basler Läckerli Original 300 g (valeurs pour 100 g et ingrédients)",
+      "url": "https://www.laeckerli-huus.ch/en/BaslerLackerliOriginal300g/artdet/1368"
+    },
+    {
+      "label": "Base d'aliments calorio : Läckerli (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/lackerli-bs"
+    },
+    {
+      "label": "Base d'aliments calorio : Mailänderli (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/mailanderli"
+    },
+    {
+      "label": "Base d'aliments calorio : étoile à la cannelle (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/etoile-a-la-cannelle"
+    },
+    {
+      "label": "Base d'aliments calorio : mandarine (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/mandarine"
+    },
+    {
+      "label": "Base d'aliments calorio : café au lait (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/cafe-au-lait"
+    }
+  ],
+  "fr": {
+    "slug": "calories-laeckerli-bale",
+    "title": "Läckerli de Bâle : combien de calories par pièce ?",
+    "cardTitle": "Un Läckerli, combien de calories ?",
+    "description": "Un Läckerli de Bâle d'environ 8 g compte environ 32 kcal, le sachet de 4 environ 128 kcal. Valeurs, sucre, comparaison avec les biscuits de Noël.",
+    "seoTitle": "Läckerli calories : 32 kcal par pièce, 388 kcal/100 g",
+    "seoDescription": "Un Läckerli de Bâle compte environ 32 kcal pour 8 g, selon les valeurs de Läckerli Huus (388 kcal pour 100 g). Sucre, portions et biscuits de Noël.",
+    "intro": "Un Läckerli de Bâle pèse environ 8 g et compte **environ 32 kcal**. Le sachet de 4 Läckerli (33 g) en apporte **128 kcal**, selon les valeurs de Läckerli Huus : c'est l'un des biscuits de Noël les plus légers par pièce.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Les calories selon la quantité"
+      },
+      {
+        "type": "p",
+        "text": "Läckerli Huus indique **388 kcal pour 100 g** de Basler Läckerli Original. Son sachet snack de 33 g contient 4 Läckerli : une pièce pèse donc environ 8 g."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Quantité",
+          "Poids",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "1 Läckerli",
+            "≈ 8 g",
+            "32 kcal"
+          ],
+          [
+            "3 Läckerli",
+            "≈ 25 g",
+            "96 kcal"
+          ],
+          [
+            "Sachet snack (4 Läckerli)",
+            "33 g",
+            "128 kcal"
+          ],
+          [
+            "Environ 12 Läckerli",
+            "100 g",
+            "388 kcal"
+          ],
+          [
+            "Boîte entière",
+            "300 g",
+            "1164 kcal"
+          ]
+        ],
+        "note": "Les Läckerli d'autres marques ou faits maison varient un peu : la base calorio compte 360 kcal pour 100 g. L'étiquette donne la valeur exacte."
+      },
+      {
+        "type": "h2",
+        "text": "Peu de gras, beaucoup de miel"
+      },
+      {
+        "type": "p",
+        "text": "Le Läckerli se fait avec de la farine, du **miel**, du sucre, des amandes et des noisettes, des écorces d'orange et de citron confites, des épices et du kirsch. Contrairement aux Mailänderli au beurre, il contient très peu de matières grasses, mais il est riche en sucres :"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Pour",
+          "100 g",
+          "1 Läckerli (≈ 8 g)"
+        ],
+        "rows": [
+          [
+            "Énergie",
+            "388 kcal",
+            "32 kcal"
+          ],
+          [
+            "Matières grasses",
+            "6 g",
+            "0,5 g"
+          ],
+          [
+            "Glucides",
+            "75 g",
+            "6,2 g"
+          ],
+          [
+            "dont sucres",
+            "48 g",
+            "4 g"
+          ],
+          [
+            "Protéines",
+            "6 g",
+            "0,5 g"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Comparé aux autres biscuits de Noël"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Biscuit",
+          "1 pièce",
+          "Calories par pièce"
+        ],
+        "rows": [
+          [
+            "Läckerli",
+            "≈ 8 g",
+            "32 kcal"
+          ],
+          [
+            "Mailänderli",
+            "14 g",
+            "60 kcal"
+          ],
+          [
+            "Étoile à la cannelle",
+            "13 g",
+            "65 kcal"
+          ],
+          [
+            "Spitzbub",
+            "24 g",
+            "120 kcal"
+          ]
+        ],
+        "note": "Pour 100 g, le Läckerli (388 kcal) est aussi en dessous des Mailänderli (431 kcal) et des étoiles à la cannelle (505 kcal), qui contiennent plus de beurre ou d'amandes."
+      },
+      {
+        "type": "h2",
+        "text": "La pause Läckerli"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Élément",
+          "Quantité",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Läckerli",
+            "2 pièces (≈ 16 g)",
+            "64 kcal"
+          ],
+          [
+            "Mandarine",
+            "100 g",
+            "53 kcal"
+          ],
+          [
+            "Thé",
+            "2 dl",
+            "≈ 2 kcal"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 120 kcal"
+          ]
+        ],
+        "note": "Avec un café au lait (2 dl) à la place du thé, compte environ 150 kcal."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Sers-les sur une assiette** plutôt que de piocher dans la boîte : tu sais combien tu en as mangé.",
+          "**Prends ton temps** : le Läckerli est ferme et se savoure lentement, c'est son avantage.",
+          "**Associe-le à un fruit** : une mandarine ou une clémentine apporte du volume pour une cinquantaine de kcal.",
+          "**Ouvre une boîte à la fois** : quand trois sortes sont ouvertes sur la table, on goûte à tout."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Le bon réflexe",
+        "text": "Le Läckerli fait partie des fêtes, surtout à Bâle. À 32 kcal la pièce, deux ou trois avec un thé, ça se glisse sans souci dans une journée. Savoure-les sans culpabiliser."
+      },
+      {
+        "type": "p",
+        "text": "**Tous les biscuits de Noël :** Mailänderli, Brunsli, étoiles à la cannelle et Spitzbuben dans notre [guide des biscuits de Noël suisses](/mag/calories-biscuits-noel-suisses), et le [vin chaud](/mag/calories-vin-chaud) pour aller avec."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de calories dans un Läckerli ?",
+        "a": "Environ 32 kcal pour un Läckerli de 8 g, selon les valeurs de Läckerli Huus (388 kcal pour 100 g). Trois Läckerli font environ 96 kcal."
+      },
+      {
+        "q": "Combien pèse un Läckerli ?",
+        "a": "Environ 8 g : le sachet snack de Läckerli Huus contient 4 Läckerli pour 33 g. Les Läckerli faits maison ou d'autres marques peuvent être un peu plus grands."
+      },
+      {
+        "q": "Y a-t-il de l'alcool dans les Läckerli ?",
+        "a": "Oui, la liste d'ingrédients de Läckerli Huus mentionne du kirsch dans la pâte et dans le glaçage. Si tu évites complètement l'alcool, renseigne-toi auprès du fabricant."
+      },
+      {
+        "q": "Comment noter des Läckerli dans calorio ?",
+        "a": "Cherche « Läckerli » dans calorio et indique le poids, environ 8 g par pièce. La fiche calorio compte 360 kcal pour 100 g ; pour les Läckerli Huus (388 kcal pour 100 g), compte environ 32 kcal par pièce."
+      }
+    ],
+    "social": "Le Läckerli, c'est comme les chips : personne n'en mange qu'un 🍪😇\n\nBonne nouvelle : un Läckerli de Bâle pèse environ 8 g et compte environ 32 kcal. Le sachet de 4 : 128 kcal, selon les valeurs de Läckerli Huus. Peu de gras, mais du miel et du sucre.\n\nTu en manges combien d'un coup ? Avoue en commentaire 👇 Et tague la personne qui vide toujours la boîte avant Noël. Tout le détail dans le Mag calorio : calorio.ch/mag\n\nBasler Läckerli: rund 32 kcal pro Stück. Alles im calorio Magazin.\n\n#calorio #laeckerli #laeckerlihuus #basel #noel #suisse #suisseromande #compteurdecalories"
+  },
+  "de": {
+    "slug": "basler-laeckerli-kalorien",
+    "title": "Basler Läckerli: wie viele Kalorien pro Stück?",
+    "cardTitle": "Ein Läckerli: wie viele Kalorien?",
+    "description": "Ein Basler Läckerli von rund 8 g hat etwa 32 kcal, der Snack-Beutel mit 4 Stück rund 128 kcal. Nährwerte, Zucker und Vergleich mit Weihnachtsguetzli.",
+    "seoTitle": "Läckerli Kalorien: 32 kcal pro Stück, 388 kcal/100 g",
+    "seoDescription": "Ein Basler Läckerli hat rund 32 kcal pro 8 g, gemäss den Werten vom Läckerli Huus (388 kcal pro 100 g). Mit Zucker, Portionen und Weihnachtsguetzli.",
+    "intro": "Ein Basler Läckerli wiegt rund 8 g und hat **etwa 32 kcal**. Der Snack-Beutel mit 4 Läckerli (33 g) liefert **128 kcal**, gemäss den Werten vom Läckerli Huus: pro Stück eines der leichtesten Weihnachtsguetzli.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Kalorien nach Menge"
+      },
+      {
+        "type": "p",
+        "text": "Das Läckerli Huus gibt **388 kcal pro 100 g** Basler Läckerli Original an. Im Snack-Beutel mit 33 g stecken 4 Läckerli: Ein Stück wiegt also rund 8 g."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Menge",
+          "Gewicht",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "1 Läckerli",
+            "≈ 8 g",
+            "32 kcal"
+          ],
+          [
+            "3 Läckerli",
+            "≈ 25 g",
+            "96 kcal"
+          ],
+          [
+            "Snack-Beutel (4 Läckerli)",
+            "33 g",
+            "128 kcal"
+          ],
+          [
+            "Rund 12 Läckerli",
+            "100 g",
+            "388 kcal"
+          ],
+          [
+            "Ganze Schachtel",
+            "300 g",
+            "1164 kcal"
+          ]
+        ],
+        "note": "Läckerli anderer Marken oder hausgemachte variieren etwas: Die calorio Datenbank rechnet mit 360 kcal pro 100 g. Die Etikette zeigt den genauen Wert."
+      },
+      {
+        "type": "h2",
+        "text": "Wenig Fett, viel Honig"
+      },
+      {
+        "type": "p",
+        "text": "Läckerli bestehen aus Mehl, **Honig**, Zucker, Mandeln und Haselnüssen, Orangeat und Zitronat, Gewürzen und Kirsch. Anders als die Mailänderli mit Butter haben sie sehr wenig Fett, aber viel Zucker:"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Pro",
+          "100 g",
+          "1 Läckerli (≈ 8 g)"
+        ],
+        "rows": [
+          [
+            "Energie",
+            "388 kcal",
+            "32 kcal"
+          ],
+          [
+            "Fett",
+            "6 g",
+            "0,5 g"
+          ],
+          [
+            "Kohlenhydrate",
+            "75 g",
+            "6,2 g"
+          ],
+          [
+            "davon Zucker",
+            "48 g",
+            "4 g"
+          ],
+          [
+            "Eiweiss",
+            "6 g",
+            "0,5 g"
+          ]
+        ]
+      },
+      {
+        "type": "h2",
+        "text": "Im Vergleich mit anderen Weihnachtsguetzli"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Guetzli",
+          "1 Stück",
+          "Kalorien pro Stück"
+        ],
+        "rows": [
+          [
+            "Läckerli",
+            "≈ 8 g",
+            "32 kcal"
+          ],
+          [
+            "Mailänderli",
+            "14 g",
+            "60 kcal"
+          ],
+          [
+            "Zimtstern",
+            "13 g",
+            "65 kcal"
+          ],
+          [
+            "Spitzbub",
+            "24 g",
+            "120 kcal"
+          ]
+        ],
+        "note": "Auch pro 100 g liegt das Läckerli (388 kcal) unter Mailänderli (431 kcal) und Zimtsternen (505 kcal), die mehr Butter oder Mandeln enthalten."
+      },
+      {
+        "type": "h2",
+        "text": "Die Läckerli-Pause"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Zutat",
+          "Menge",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Läckerli",
+            "2 Stück (≈ 16 g)",
+            "64 kcal"
+          ],
+          [
+            "Mandarine",
+            "100 g",
+            "53 kcal"
+          ],
+          [
+            "Tee",
+            "2 dl",
+            "≈ 2 kcal"
+          ],
+          [
+            "Total",
+            "",
+            "≈ 120 kcal"
+          ]
+        ],
+        "note": "Mit einem Milchkaffee (2 dl) statt Tee sind es rund 150 kcal."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Auf einen Teller legen** statt aus der Schachtel naschen: So weisst du, wie viele es waren.",
+          "**Langsam geniessen**: Das Läckerli ist fest und will gekaut werden, das ist sein Vorteil.",
+          "**Mit einer Frucht kombinieren**: Eine Mandarine oder Clementine bringt Volumen für rund 50 kcal.",
+          "**Eine Schachtel aufs Mal**: Wenn drei Sorten offen auf dem Tisch stehen, probiert man alles."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Der richtige Reflex",
+        "text": "Läckerli gehören zur Adventszeit, vor allem in Basel. Mit 32 kcal pro Stück passen zwei oder drei mit einem Tee problemlos in den Tag. Geniess sie ohne schlechtes Gewissen."
+      },
+      {
+        "type": "p",
+        "text": "**Alle Weihnachtsguetzli:** Mailänderli, Brunsli, Zimtsterne und Spitzbuben im [Guetzli-Ratgeber](/de/magazin/weihnachtsguetzli-kalorien), und dazu der [Glühwein](/de/magazin/gluehwein-kalorien)."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wie viele Kalorien hat ein Läckerli?",
+        "a": "Rund 32 kcal für ein Läckerli von 8 g, gemäss den Werten vom Läckerli Huus (388 kcal pro 100 g). Drei Läckerli haben rund 96 kcal."
+      },
+      {
+        "q": "Wie viel wiegt ein Läckerli?",
+        "a": "Rund 8 g: Im Snack-Beutel vom Läckerli Huus sind 4 Läckerli mit 33 g. Hausgemachte oder andere Marken können etwas grösser sein."
+      },
+      {
+        "q": "Ist Alkohol in Läckerli?",
+        "a": "Ja, die Zutatenliste vom Läckerli Huus nennt Kirsch im Teig und in der Glasur. Wenn du Alkohol ganz meidest, erkundige dich beim Hersteller."
+      },
+      {
+        "q": "Wie erfasse ich Läckerli in calorio?",
+        "a": "Suche in calorio nach «Läckerli» und gib das Gewicht ein, rund 8 g pro Stück. calorio rechnet mit 360 kcal pro 100 g; für Läckerli vom Läckerli Huus (388 kcal pro 100 g) zählst du rund 32 kcal pro Stück."
+      }
+    ],
+    "social": "Läckerli sind wie Chips: Niemand isst nur eins 🍪😇\n\nGute Nachricht: Ein Basler Läckerli wiegt rund 8 g und hat etwa 32 kcal. Der Beutel mit 4 Stück: 128 kcal, gemäss den Werten vom Läckerli Huus. Wenig Fett, aber Honig und Zucker.\n\nAlles im calorio Magazin: calorio.ch/de/magazin\n\n#calorio #laeckerli #laeckerlihuus #basel #advent #schweiz #kalorienzähler"
+  }
+}

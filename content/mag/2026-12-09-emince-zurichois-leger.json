@@ -92,6 +92,31 @@
     "blocks": [
       {
         "type": "h2",
+        "text": "Léger ou classique : la différence"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Assiette",
+          "Portion",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Émincé léger au poulet, avec riz",
+            "1 assiette",
+            "440 kcal"
+          ],
+          [
+            "Émincé classique, avec rösti",
+            "1 assiette",
+            "700 kcal"
+          ]
+        ],
+        "note": "Valeurs arrondies : le détail des deux assiettes est juste en dessous."
+      },
+      {
+        "type": "h2",
         "text": "Le classique : environ 700 kcal"
       },
       {
@@ -293,6 +318,31 @@
     "seoDescription": "Zürcher Geschnetzeltes leicht mit Poulet und Halbrahm: rund 440 kcal mit Reis und 40 g Eiweiss, statt 700 kcal für den Klassiker mit Rösti. Mit Rezept.",
     "intro": "Ein klassisches Zürcher Geschnetzeltes mit Rösti liefert **rund 700 kcal**. Mit Pouletbrust, vielen Champignons und etwas Halbrahm sinkt der Teller auf **rund 440 kcal mit Reis**, bei fast 40 g Eiweiss.",
     "blocks": [
+      {
+        "type": "h2",
+        "text": "Leicht oder klassisch: der Unterschied"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Teller",
+          "Portion",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Leichtes Geschnetzeltes mit Poulet und Reis",
+            "1 Teller",
+            "440 kcal"
+          ],
+          [
+            "Klassisches Geschnetzeltes mit Rösti",
+            "1 Teller",
+            "700 kcal"
+          ]
+        ],
+        "note": "Gerundete Werte: Die Details beider Teller stehen gleich darunter."
+      },
       {
         "type": "h2",
         "text": "Der Klassiker: rund 700 kcal"

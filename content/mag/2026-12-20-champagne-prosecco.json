@@ -1,0 +1,397 @@
+{
+  "id": "champagne-prosecco-calories",
+  "date": "2026-12-20",
+  "cat": "guides",
+  "emoji": "🥂",
+  "kcal": {
+    "value": "70–80",
+    "label": {
+      "fr": "kcal par flûte (1 dl)",
+      "de": "kcal pro Cüpli (1 dl)"
+    }
+  },
+  "related": {
+    "aliments": [
+      "champagne",
+      "prosecco",
+      "vin_blanc",
+      "aperol",
+      "vin_chaud",
+      "jus_orange"
+    ]
+  },
+  "sources": [
+    {
+      "label": "Base d'aliments calorio : champagne (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/champagne"
+    },
+    {
+      "label": "Base d'aliments calorio : prosecco (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/prosecco"
+    },
+    {
+      "label": "Base d'aliments calorio : vin blanc (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/vin-blanc"
+    },
+    {
+      "label": "Base d'aliments calorio : Aperol spritz (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/aperol-spritz"
+    },
+    {
+      "label": "Base d'aliments calorio : vin chaud (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/vin-chaud"
+    },
+    {
+      "label": "Base d'aliments calorio : jus d'orange (valeurs pour 100 g)",
+      "url": "https://calorio.ch/calories/jus-d-orange"
+    },
+    {
+      "label": "Règlement (UE) 2019/33, annexe III : mentions de la teneur en sucre des vins mousseux (brut, extra dry, demi-sec…)",
+      "url": "https://legislation.gov.uk/eur/2019/33/annex/III/2020-01-31"
+    },
+    {
+      "label": "Règlement (UE) 1169/2011, annexe XIV : coefficients de conversion (alcool 7 kcal/g, glucides 4 kcal/g)",
+      "url": "https://www.legislation.gov.uk/eur/2011/1169/annex/XIV"
+    }
+  ],
+  "fr": {
+    "slug": "calories-champagne-prosecco",
+    "title": "Champagne et prosecco : combien de calories dans une flûte ?",
+    "cardTitle": "Champagne, prosecco : combien de calories ?",
+    "description": "Une flûte de champagne ou de prosecco brut (1 dl) apporte environ 70 à 80 kcal, surtout à cause de l'alcool. Brut, extra dry, demi-sec et bouteille.",
+    "intro": "Une flûte de champagne ou de prosecco brut (1 dl) apporte **environ 70 à 80 kcal**. Presque tout vient de l'alcool : le sucre ne compte que pour quelques calories, sauf dans les mousseux demi-sec ou doux.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "D'où viennent les calories des bulles"
+      },
+      {
+        "type": "p",
+        "text": "Un gramme d'alcool apporte **7 kcal**, contre 4 kcal pour un gramme de sucre (coefficients du règlement européen sur l'information nutritionnelle). Une flûte de 1 dl à 12 % vol. contient 12 ml d'alcool, soit environ 9,5 g : **environ 66 kcal rien que pour l'alcool**. Le sucre ajouté au dosage fait ensuite la différence entre brut et demi-sec."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Mousseux (1 dl)",
+          "Sucre",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Prosecco brut, 11 % vol.",
+            "moins de 12 g/l",
+            "≈ 61–66 kcal"
+          ],
+          [
+            "Prosecco extra dry, 11 % vol.",
+            "12 à 17 g/l",
+            "≈ 66–68 kcal"
+          ],
+          [
+            "Champagne brut, 12 % vol.",
+            "moins de 12 g/l",
+            "≈ 66–71 kcal"
+          ],
+          [
+            "Mousseux demi-sec, 12 % vol.",
+            "32 à 50 g/l",
+            "≈ 79–86 kcal"
+          ]
+        ],
+        "note": "Calcul : alcool (7 kcal/g) + sucre (4 kcal/g), avec les teneurs en sucre fixées par le règlement européen pour chaque mention. Les autres composants du vin ajoutent encore quelques kcal : la base calorio compte 76 kcal pour 1 dl de champagne et 80 kcal pour 1 dl de prosecco. Le degré exact est sur l'étiquette."
+      },
+      {
+        "type": "p",
+        "text": "Conclusion : entre champagne et prosecco, l'écart est minime. Le **degré d'alcool** et la mention **brut ou demi-sec** comptent bien plus que l'appellation."
+      },
+      {
+        "type": "h2",
+        "text": "Flûte, verre bien servi, bouteille"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Portion",
+          "Volume",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Petite flûte d'apéro",
+            "1 dl",
+            "≈ 76 kcal"
+          ],
+          [
+            "Flûte bien remplie",
+            "1,5 dl",
+            "≈ 114 kcal"
+          ],
+          [
+            "Trois flûtes dans la soirée",
+            "3 dl",
+            "≈ 228 kcal"
+          ],
+          [
+            "Une bouteille entière",
+            "75 cl",
+            "≈ 570 kcal"
+          ]
+        ],
+        "note": "Calculé avec la valeur calorio du champagne (76 kcal pour 1 dl)."
+      },
+      {
+        "type": "h2",
+        "text": "Comparé aux autres verres des fêtes"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Boisson",
+          "Portion",
+          "Calories"
+        ],
+        "rows": [
+          [
+            "Mimosa (moitié champagne, moitié jus d'orange)",
+            "1 dl",
+            "≈ 60 kcal"
+          ],
+          [
+            "Champagne",
+            "1 dl",
+            "≈ 76 kcal"
+          ],
+          [
+            "Prosecco",
+            "1 dl",
+            "≈ 80 kcal"
+          ],
+          [
+            "Vin blanc",
+            "1 dl",
+            "≈ 82 kcal"
+          ],
+          [
+            "Vin chaud",
+            "2 dl",
+            "≈ 220 kcal"
+          ],
+          [
+            "Aperol spritz",
+            "2 dl",
+            "≈ 220 kcal"
+          ]
+        ],
+        "note": "Valeurs de la base d'aliments calorio."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Choisis brut ou extra brut** : c'est la mention la moins sucrée sur l'étiquette.",
+          "**Sers des flûtes de 1 dl** : une flûte remplie à ras bord, c'est vite 1,5 dl.",
+          "**Un verre d'eau entre deux flûtes** : ça désaltère, et la soirée dure plus longtemps.",
+          "**Pense à l'apéro** : les amuse-bouches et les chips pèsent souvent plus que les bulles.",
+          "**Sans alcool ?** Les boissons pétillantes au jus de raisin contiennent du sucre de raisin : regarde la valeur sur l'étiquette."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Le bon réflexe",
+        "text": "Une flûte pour trinquer aux fêtes, ça se savoure sans calculatrice. Si tu veux garder un œil sur la soirée, note simplement le nombre de verres : sur une semaine de fêtes, c'est ce total qui compte, pas un seul toast. Et si tu prends le volant, le meilleur verre reste celui sans alcool."
+      },
+      {
+        "type": "p",
+        "text": "**Les fêtes dans le Mag :** le [vin chaud](/mag/calories-vin-chaud) (220 kcal le verre), les [biscuits de Noël suisses](/mag/calories-biscuits-noel-suisses) et la [fondue chinoise](/mag/calories-fondue-chinoise) du réveillon."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de calories dans une coupe de champagne ?",
+        "a": "Environ 70 à 80 kcal pour une flûte de 1 dl de champagne brut. Une flûte bien remplie (1,5 dl) monte à environ 115 kcal."
+      },
+      {
+        "q": "Prosecco ou champagne : lequel a le moins de calories ?",
+        "a": "Ils sont presque à égalité. Le prosecco est souvent un peu moins alcoolisé (autour de 11 % vol. contre 12 %), mais il est souvent vendu en extra dry, un peu plus sucré que le brut. L'écart reste de quelques kcal par flûte."
+      },
+      {
+        "q": "Combien de calories dans une bouteille de champagne ?",
+        "a": "Environ 525 à 570 kcal pour une bouteille de 75 cl de champagne brut, soit environ 7 flûtes de 1 dl."
+      },
+      {
+        "q": "Comment noter une flûte de champagne dans calorio ?",
+        "a": "Cherche « Champagne » ou « Prosecco » dans calorio et indique 100 g pour une flûte de 1 dl (1 dl de vin pèse environ 100 g). Pour un spritz ou un vin chaud, cherche « Aperol spritz » ou « Vin chaud »."
+      }
+    ],
+    "social": "Le champagne, c'est que des bulles. Et les bulles, ça compte pas. Non ? 🥂😇\n\nPresque : une flûte de brut (1 dl) apporte environ 70 à 80 kcal, et c'est surtout l'alcool, pas le sucre. La bouteille à partager : 525 à 570 kcal.\n\nTeam champagne, team prosecco ou team « moi c'est le jus d'orange » ? Dis-le-nous en commentaire 👇 Le calcul et les astuces pour l'apéro des fêtes sont dans le Mag calorio : calorio.ch/mag\n\nChampagner und Prosecco: rund 70 bis 80 kcal pro Cüpli. Alles im calorio Magazin.\n\n#calorio #champagne #prosecco #apero #noel #nouvelan #suisseromande #compteurdecalories"
+  },
+  "de": {
+    "slug": "kalorien-champagner-prosecco",
+    "title": "Champagner und Prosecco: wie viele Kalorien hat ein Cüpli?",
+    "cardTitle": "Champagner, Prosecco: Kalorien pro Cüpli",
+    "description": "Ein Cüpli Champagner oder Prosecco brut (1 dl) hat rund 70 bis 80 kcal, vor allem wegen des Alkohols. Brut, Extra Dry, Demi-Sec und die ganze Flasche.",
+    "intro": "Ein Cüpli Champagner oder Prosecco brut (1 dl) liefert **rund 70 bis 80 kcal**. Fast alles stammt vom Alkohol: Der Zucker macht nur ein paar Kalorien aus, ausser bei halbtrockenem oder süssem Schaumwein.",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Woher die Kalorien im Schaumwein kommen"
+      },
+      {
+        "type": "p",
+        "text": "Ein Gramm Alkohol liefert **7 kcal**, ein Gramm Zucker 4 kcal (Umrechnungsfaktoren der EU-Verordnung zur Lebensmittelinformation). Ein Cüpli mit 1 dl und 12 % vol. enthält 12 ml Alkohol, also rund 9,5 g: **etwa 66 kcal allein vom Alkohol**. Der zugesetzte Zucker (die Dosage) macht dann den Unterschied zwischen Brut und Demi-Sec."
+      },
+      {
+        "type": "table",
+        "head": [
+          "Schaumwein (1 dl)",
+          "Zucker",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Prosecco brut, 11 % vol.",
+            "unter 12 g/l",
+            "≈ 61–66 kcal"
+          ],
+          [
+            "Prosecco extra dry, 11 % vol.",
+            "12 bis 17 g/l",
+            "≈ 66–68 kcal"
+          ],
+          [
+            "Champagner brut, 12 % vol.",
+            "unter 12 g/l",
+            "≈ 66–71 kcal"
+          ],
+          [
+            "Schaumwein demi-sec, 12 % vol.",
+            "32 bis 50 g/l",
+            "≈ 79–86 kcal"
+          ]
+        ],
+        "note": "Berechnung: Alkohol (7 kcal/g) + Zucker (4 kcal/g), mit den Zuckergehalten, die die EU-Verordnung für jede Angabe festlegt. Die übrigen Bestandteile des Weins bringen noch ein paar kcal dazu: Die calorio Datenbank rechnet mit 76 kcal pro dl Champagner und 80 kcal pro dl Prosecco. Den genauen Alkoholgehalt findest du auf der Etikette."
+      },
+      {
+        "type": "p",
+        "text": "Fazit: Zwischen Champagner und Prosecco ist der Unterschied klein. Der **Alkoholgehalt** und die Angabe **brut oder demi-sec** zählen viel mehr als die Herkunft."
+      },
+      {
+        "type": "h2",
+        "text": "Cüpli, volles Glas, ganze Flasche"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Portion",
+          "Menge",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Kleines Apéro-Cüpli",
+            "1 dl",
+            "≈ 76 kcal"
+          ],
+          [
+            "Gut gefülltes Cüpli",
+            "1,5 dl",
+            "≈ 114 kcal"
+          ],
+          [
+            "Drei Cüpli am Abend",
+            "3 dl",
+            "≈ 228 kcal"
+          ],
+          [
+            "Eine ganze Flasche",
+            "75 cl",
+            "≈ 570 kcal"
+          ]
+        ],
+        "note": "Berechnet mit dem calorio Wert für Champagner (76 kcal pro dl)."
+      },
+      {
+        "type": "h2",
+        "text": "Im Vergleich mit anderen Festtagsgetränken"
+      },
+      {
+        "type": "table",
+        "head": [
+          "Getränk",
+          "Menge",
+          "Kalorien"
+        ],
+        "rows": [
+          [
+            "Mimosa (halb Champagner, halb Orangensaft)",
+            "1 dl",
+            "≈ 60 kcal"
+          ],
+          [
+            "Champagner",
+            "1 dl",
+            "≈ 76 kcal"
+          ],
+          [
+            "Prosecco",
+            "1 dl",
+            "≈ 80 kcal"
+          ],
+          [
+            "Weisswein",
+            "1 dl",
+            "≈ 82 kcal"
+          ],
+          [
+            "Glühwein",
+            "2 dl",
+            "≈ 220 kcal"
+          ],
+          [
+            "Aperol Spritz",
+            "2 dl",
+            "≈ 220 kcal"
+          ]
+        ],
+        "note": "Werte aus der calorio Lebensmitteldatenbank."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "**Wähle brut oder extra brut**: Das ist die Angabe mit am wenigsten Zucker auf der Etikette.",
+          "**Schenk 1 dl ein**: Ein randvolles Cüpli hat schnell 1,5 dl.",
+          "**Ein Glas Wasser zwischendurch**: Es löscht den Durst, und der Abend dauert länger.",
+          "**Denk ans Apéro**: Häppchen und Chips zählen oft mehr als die Bläterli.",
+          "**Alkoholfrei?** Prickelnde Getränke aus Traubensaft enthalten Traubenzucker: Schau auf der Etikette nach."
+        ]
+      },
+      {
+        "type": "tip",
+        "title": "Der richtige Reflex",
+        "text": "Ein Cüpli zum Anstossen darf man ohne Taschenrechner geniessen. Wenn du den Abend im Blick behalten willst, notiere einfach die Anzahl Gläser: Über die Festtage zählt das Total, nicht ein einzelner Toast. Und wer fährt, wählt am besten das alkoholfreie Glas."
+      },
+      {
+        "type": "p",
+        "text": "**Festtage im Magazin:** [Glühwein](/de/magazin/gluehwein-kalorien) (220 kcal pro Becher), [Weihnachtsguetzli](/de/magazin/weihnachtsguetzli-kalorien) und das [Fondue chinoise](/de/magazin/kalorien-fondue-chinoise) für Silvester."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wie viele Kalorien hat ein Glas Champagner?",
+        "a": "Rund 70 bis 80 kcal für ein Cüpli mit 1 dl Champagner brut. Ein gut gefülltes Glas (1,5 dl) hat etwa 115 kcal."
+      },
+      {
+        "q": "Prosecco oder Champagner: Was hat weniger Kalorien?",
+        "a": "Beide liegen fast gleichauf. Prosecco hat oft etwas weniger Alkohol (um 11 % vol. statt 12 %), wird aber oft als Extra Dry verkauft, also etwas süsser als Brut. Der Unterschied beträgt nur ein paar kcal pro Glas."
+      },
+      {
+        "q": "Wie viele Kalorien hat eine Flasche Champagner?",
+        "a": "Rund 525 bis 570 kcal für eine 75-cl-Flasche Champagner brut, also rund 7 Cüpli à 1 dl."
+      },
+      {
+        "q": "Wie erfasse ich ein Cüpli in calorio?",
+        "a": "Suche in calorio nach «Champagner» oder «Prosecco» und gib 100 g für ein Glas mit 1 dl ein (1 dl Wein wiegt rund 100 g). Für einen Spritz oder Glühwein suchst du «Aperol Spritz» oder «Glühwein»."
+      }
+    ],
+    "social": "Champagner ist nur Bläterli. Und Bläterli zählen nicht. Oder? 🥂😇\n\nFast: Ein Cüpli brut (1 dl) hat rund 70 bis 80 kcal, und das kommt vor allem vom Alkohol, nicht vom Zucker. Die ganze Flasche: 525 bis 570 kcal.\n\nTeam Champagner, Team Prosecco oder Team Orangensaft? Alles im calorio Magazin: calorio.ch/de/magazin\n\n#calorio #champagner #prosecco #apero #silvester #schweiz #kalorienzähler"
+  }
+}
